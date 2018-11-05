@@ -36,4 +36,4 @@ Bienvenue dans le topic dédié aux claviers mécaniques. Ce premier post vise e
 
 ---
 
-body
+![1. Généralités](https://i.imgur.com/E43GjGX.png)
