@@ -12,7 +12,7 @@ Ces défauts sont partiellement atténués par les interrupteurs à ciseaux, que
 
 ### • Particularités et avantages du mécanique
 
-Les claviers mécaniques ont un fonctionnement différent : en lieu et place d'un dôme en caoutchouc qui s’affaisse d'un coup, on trouve sous chaque touche un *interrupteur (switch)* à la course [b]progressive[/b]. Si la course de la touche est similaire (en général autour de 4mm avec quelques variations suivant le type de switch), [b]l'actuation (le stade où la frappe est prise en compte)[/b] se produit environ à mi-course ; et comme la résistance de la touche est assurée par un ressort souple, il est tout à fait possible de ne l'enfoncer qu'à moitié, ce qui rend la frappe bien plus légère (et potentiellement silencieuse, lorsque le switch n'émet pas de "clic" mécanique).
+Les claviers mécaniques ont un fonctionnement différent : en lieu et place d'un dôme en caoutchouc qui s’affaisse d'un coup, on trouve sous chaque touche un **interrupteur (switch)** à la course [b]progressive[/b]. Si la course de la touche est similaire (en général autour de 4mm avec quelques variations suivant le type de switch), [b]l'actuation (le stade où la frappe est prise en compte)[/b] se produit environ à mi-course ; et comme la résistance de la touche est assurée par un ressort souple, il est tout à fait possible de ne l'enfoncer qu'à moitié, ce qui rend la frappe bien plus légère (et potentiellement silencieuse, lorsque le switch n'émet pas de "clic" mécanique).
 
 
 • [b]Le bruit, une critique infondée ?[/b]
