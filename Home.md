@@ -10,7 +10,7 @@ Le principal défaut d'un clavier à dômes caoutchouc tient à son fonctionneme
 Ces défauts sont partiellement atténués par les interrupteurs à ciseaux, que l'on trouve sur certains claviers à dômes dits haut de gamme : le mécanisme de ciseaux et des dômes moins durs peuvent rendre la frappe plus souple et moins bruyante, mais il est toujours nécessaire d'appuyer à fond pour que la frappe soit prise en compte ; ceci ajouté à la faible course de la touche (environ 2 mm) participe à rendre la frappe fatigante à la longue.
 
 
-• [b]Particularités et avantages du mécanique[/b]
+#### • Particularités et avantages du mécanique
 
 Les claviers mécaniques ont un fonctionnement différent : en lieu et place d'un dôme en caoutchouc qui s’affaisse d'un coup, on trouve sous chaque touche un [b]interrupteur (switch)[/b] à la course [b]progressive[/b]. Si la course de la touche est similaire (en général autour de 4mm avec quelques variations suivant le type de switch), [b]l'actuation (le stade où la frappe est prise en compte)[/b] se produit environ à mi-course ; et comme la résistance de la touche est assurée par un ressort souple, il est tout à fait possible de ne l'enfoncer qu'à moitié, ce qui rend la frappe bien plus légère (et potentiellement silencieuse, lorsque le switch n'émet pas de "clic" mécanique).
 
