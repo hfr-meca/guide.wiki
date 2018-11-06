@@ -39,7 +39,7 @@ La **disposition logique** correspond à la répartition des caractères sur les
 - ISO UK pour le qwerty britannique (105 touches)
 - ANSI US pour le qwerty américain (104 touches) ou plus simplement ANSI (il n'en existe pas de variantes régionales comme pour l'ISO)
 
-Et ainsi de suite. Pour plus d'infos sur les différentes variantes, cf. [wikipedia](http://en.wikipedia.org/wiki/Keyboard_layout#QWERTY-based_layouts_for_Latin_script]).
+Et ainsi de suite. Pour plus d'infos sur les différentes variantes, cf. [wikipedia](http://en.wikipedia.org/wiki/Keyboard_layout#QWERTY-based_layouts_for_Latin_script).
 
 
 ### • Langue et OS
