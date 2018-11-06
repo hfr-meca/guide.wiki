@@ -12,6 +12,8 @@ On trouve des claviers de toutes les tailles (et maintenant [de toutes les forme
 
 ![](https://i.imgur.com/MYkYlvP.png)
 
+&nbsp;
+
 • Les **formats compacts** : tout ce qui est moins grand qu'un TKL. 
 
 - Le **60%** ne comprend que le bloc principal d'un clavier (sans les touches F- ni le bloc directionnel), toutes les touches supprimées se trouvant sur un deuxième *layer*, c'est à dire la plupart du temps accessibles via une combinaison avec Fn. 
