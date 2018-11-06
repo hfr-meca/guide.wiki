@@ -33,7 +33,7 @@ On distingue principalement trois types de plastiques utilisés pour la fabricat
 
 - **Le PBT** (polybutylène téréphtalate) est moins répandu car plus cher du fait d'un processus de fabrication plus délicat que pour l'ABS. Il a l'avantage d'être bien plus résistant à l'usure, ce qui lui permet, grâce à sa texture souvent légèrement granuleuse au toucher, de ne pas être affecté par le phénomène de "brillance" propre à l'ABS plus lisse (ou de façon très marginale, et après une période d'utilisation bien plus longue). Les touches PBT sont parfois disponibles en PBT fin, mais plus souvent en PBT épais, qui sont plus appréciées du fait de la sonorité plus sourde qu'elles confèrent au clavier.
 
-Les légendes peuvent être *dyesub* ou *laser-etched*/*engraved*, le *doubleshot* est possible mais bien moins aisé à fabriquer (le PBT tend à se rétracter en se refroidissant, son moulage est plus contraignant que l'ABS) donc moins répandu.
+  Les légendes peuvent être *dyesub* ou *laser-etched*/*engraved*, le *doubleshot* est possible mais bien moins aisé à fabriquer (le PBT tend à se rétracter en se refroidissant, son moulage est plus contraignant que l'ABS) donc moins répandu.
 
 ![Touches PBT](http://reho.st/self/78f93a745b905645290bf9ae9e94118c169a05a2.png)
 
@@ -42,7 +42,7 @@ Les légendes peuvent être *dyesub* ou *laser-etched*/*engraved*, le *doublesho
 
 - **Le POM** (polyoxyméthylène, connu aussi sous le nom d'acétal ou de Delrin) est utilisé plus rarement encore que le PBT. Il offre une sensation de frappe sourde similaire au PBT tout en ayant une surface très lisse qui le rend semblable au toucher à de l'ABS usé, ce qui ne l'empêche pas d'être apprécié par certains utilisateurs. Les légendes sont en général *laser-engraved*.
 
-D'autres plastiques peuvent être utilisés, comme le PVC, utilisé abondamment par Dell, HP, Logitech et d'autres. Par ailleurs, certaines touches peuvent être réalisés en petite série en résine, en bois, voire en métal (zinc notamment), qui valent plus pour leur esthétique que pour leur apport à la sensation de frappe.
+  D'autres plastiques peuvent être utilisés, comme le PVC, utilisé abondamment par Dell, HP, Logitech et d'autres. Par ailleurs, certaines touches peuvent être réalisés en petite série en résine, en bois, voire en métal (zinc notamment), qui valent plus pour leur esthétique que pour leur apport à la sensation de frappe.
 
 &nbsp;
 
