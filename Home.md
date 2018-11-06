@@ -5,6 +5,7 @@ On trouve des claviers de toutes les tailles (et maintenant [de toutes les forme
 • Le **full size** : c'est le clavier standard avec pavé numérique et toutes ses touches (105 en Europe, 104 aux US).
 
 ![](https://i.imgur.com/S5HYkO4.png)
+
 &nbsp;
 
 • Le **TKL** ou TenKeyLess : le même, sans pavé numérique. Il a l'avantage de prendre moins de place sur le bureau et de permettre de moins écarter les bras lors d'un usage avec la souris, notamment lorsqu'on joue, ce qui autorise une posture plus naturelle et moins de fatigue au niveau des épaules.
