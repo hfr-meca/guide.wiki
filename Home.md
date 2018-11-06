@@ -14,7 +14,7 @@ Leur fonctionnement est représenté ainsi :
 
 *Switchs linéaires. Animations par Lethal Squirrel sur [geekhack.org](https://geekhack.org/index.php?topic=62946.0)*
 
-On notera que la partie colorée qui glisse contre le contact en métal (le *slider*, au sommet duquel est attachée la touche) est lisse ; c'est la forme de ce slider associée à la résistance du ressort qui détermine le feeling du switch.
+On notera que la partie colorée qui glisse contre le contact en métal (le *slider*, au sommet duquel est attachée la touche non représentée sur ces animations) est lisse ; c'est la forme de ce slider associée à la résistance du ressort qui détermine le feeling du switch.
 
 
 Les **switchs tactiles**, sont quasiment similaires, à l'exception de la forme du slider : une bosse y est présente, ce qui produit lors de la frappe une augmentation de la résistance à mi-course. C'est ce qu'on appelle le "retour tactile" ("feedback", ou encore "bump"). Ce retour tactile **ne produit pas de bruit supplémentaire** par rapport à un switch linéaire : il permet de sentir au toucher le milieu de la course, c'est à dire le point où la frappe a été prise en compte. C'est la raison pour laquelle il est plus facile d'avoir une frappe légère avec un switch tactile (le switch nous fait sentir le point au-delà duquel il n'est plus nécessaire d'appuyer), et que l'on recommande plus généralement (par facilité) ce type de switch à ceux qui écrivent beaucoup.
