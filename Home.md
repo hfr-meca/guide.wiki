@@ -1,5 +1,4 @@
-<div class="label-cat">8. Liens</div>
-
+# 8. Liens
 ![Liens utiles](https://i.imgur.com/vkORltV.png)
 
 &nbsp;
