@@ -4,7 +4,7 @@ Pour comprendre certaines notions vantées par les fabricants de claviers comme 
 
 Pour l'essentiel, un clavier est composé d'interrupteurs (*switchs*, un sous chaque touche) et d'un microcontrôleur qui sert de passerelle entre les touches et le pc : lorsque l'utilisateur appuie sur une touche, le microcontrôleur détecte cet appui et envoie via le port USB ou PS/2 le caractère correspondant (plus précisément le *[scancode](url=http://en.wikipedia.org/wiki/Scancode)*) à l'OS qui l’interprète en fonction du layout choisi dans les options de langue.
 
-Il faut donc que chaque switch soit relié au microcontrôleur, qui doit a priori disposer d'une centaine d'entrées/sorties. Or, dans le petit monde des microcontrôleurs, plus on a d'entrées/sorties, plus on est gros et puissant, et donc cher, et les contrôleurs disposant de suffisamment d'e/s pour un clavier sont inutilement puissants et chers. Pour pouvoir relier un grand nombre de switchs à un contrôleur disposant d'un nombre réduit d'e/s (typiquement 32 ou 48), on a donc recours à un arrangement en matrice : 
+Il faut donc que chaque switch soit relié au microcontrôleur, qui devrait a priori disposer d'une centaine d'entrées/sorties pour un clavier. Or, dans le petit monde des microcontrôleurs, plus on a d'entrées/sorties, plus on est gros et puissant, et donc cher, et les contrôleurs disposant de suffisamment d'e/s pour un clavier sont inutilement puissants et chers. Pour pouvoir relier un grand nombre de switchs à un contrôleur disposant d'un nombre réduit d'e/s (typiquement 32 ou 48), on a donc recours à un arrangement en matrice : 
 
 ![](http://reho.st/self/296318ff74fad0820e81fb5401ee9c5bd729be1b.png)
 
