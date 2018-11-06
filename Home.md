@@ -69,6 +69,7 @@ Pour plus de détails, vous pouvez consulter [l'article dédié](http://deskthor
 Les switchs Topre sont de type électro-capacitifs à dôme caoutchouc : au-dessus des traces de cuivre du pcb sont placés des ressorts recouverts de dômes caoutchouc enfoncés par les touches ; c'est la variation de la capacité électrique du circuit induite par la compression du ressort métallique qui active la frappe. Il s'agit donc de switchs sans contact. Le ressort est très souple et ne sert qu'à faire varier la capacité du circuit, l'essentiel de la résistance est fournie par le dôme en caoutchouc qui procure une frappe tactile, le point de résistance (bump) se trouvant au début de la frappe, plus haut donc que sur les MX tactiles. Une fois ce point dépassé le switch donne l'impression de s'enfoncer tout seul, ce qui procure une frappe sans fatigue, contrairement aux dômes caoutchouc classiques. La frappe produit un "thock" sonore souvent apprécié, mais le switch Topre existe aussi en version silencieuse (amortie). La dureté de ces switchs peut varier de 35 cN à 55 cN.
 
 ![Switch Topre](http://reho.st/gif/1ca9d071692c90f63a3ecb0f4a8cf339d20b9fa9.gif)
+
 *Source [Topre](http://www.topre.co.jp/en/products/elec/keyboards/features.html).*
 
 Plus de détails sur le [wiki de deskthority](http://deskthority.net/wiki/Topre_switch).
