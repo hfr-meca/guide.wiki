@@ -20,7 +20,7 @@ On trouve des claviers de toutes les tailles (et maintenant [de toutes les forme
 
 ![](https://reho.st/self/e1ead65fe857d32701d63f23145b61ffa2477b6e.png)
 
-- Les **75%** sont des 60% avec touches F- et des touches fléchées accolées au bloc principal.
+\- Les **75%** sont des 60% avec touches F- et des touches fléchées accolées au bloc principal.
 
 ![](https://i.imgur.com/Alk6zFv.png)
 
