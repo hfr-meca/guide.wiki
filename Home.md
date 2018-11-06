@@ -24,10 +24,11 @@ Dans ce schéma, les cas 1, 2, 3 et 4 ne posent pas de problèmes : le contrôle
 
 Dans le cas numéro 5, du fait de l'agencement électrique des touches, la pression de F, G et B conduit le courant (qui circule librement dans n'importe quelle direction tant qu'il y a continuité électrique) à passer par V et donc le contrôleur à détecter de façon erronée un appui sur cette touche. C'est cette détection d'un appui inexistant qu'on appelle **ghosting**.
 
+&nbsp;
 
 ![](https://i.imgur.com/vuX9KHe.png)
 
-Pour éviter ce problème, plusieurs solutions se présentent ; la plus répandue consiste à programmer le contrôleur pour qu'il bloque la prise en compte d'une troisième frappe dans la configuration décrite ci-dessus : ce blocage, qu'on appelle *ghosting* par abus de langage, est en fait du **jamming** ou **blocking** ; il est la *conséquence* de la propension d'une matrice à produire du ghosting (d'où la confusion fréquente entre les termes), et la *cause* de la limitation à deux appuis simultanés (le 2KRO, *2-key rollover*) sur bon nombre de claviers pour empêcher ce problème de se produire. On notera que techniquement parlant, un clavier peut donc avoir recours au blocage de touches comme mesure anti-ghosting, alors que la dénomination marketing "anti-ghosting" est couramment utilisée pour désigner un clavier qui n'en bloque pas...
+Pour éviter ce problème, plusieurs solutions se présentent ; la plus répandue consiste à programmer le contrôleur pour qu'il bloque la prise en compte d'une troisième frappe dans la configuration décrite ci-dessus : ce blocage, qu'on appelle *ghosting* par abus de langage, est en fait du **jamming** ou **blocking** ; il est la *solution* à la propension d'une matrice à produire du ghosting (d'où la confusion fréquente entre les termes), et la *cause* de la limitation à deux appuis simultanés (le 2KRO, *2-key rollover*) sur bon nombre de claviers pour empêcher ce problème de se produire. On notera que techniquement parlant, un clavier peut donc avoir recours au blocage de touches comme mesure anti-ghosting, alors que la dénomination marketing "anti-ghosting" est couramment utilisée pour désigner un clavier qui n'en bloque pas...
 
 Certains constructeurs choisissent de réaliser des **matrices plus complexes** ou de multiplier les liaisons différenciées entre groupes de switchs et contrôleur pour réduire au maximum les possibilités de ghosting (et donc la nécessité de bloquer les touches) : on parle souvent de matrices "typing optimized" ou "game optimized" (optimisées pour la frappe ou les jeux), qui restent souvent une solution sub-optimale dans la mesure où elles ne font souvent que déplacer le problème sur des combinaisons de touches moins fréquemment utilisées. Faute de mieux, c'est une solution plus acceptable qu'un blocage dès trois touches.
 
@@ -41,6 +42,7 @@ Cette solution à base de diodes n'est possible que sur un clavier doté d'un ci
 
 On notera enfin que ces problèmes de ghosting et de jamming ne concernent que les claviers où la prise en compte d'un appui repose sur un contact électrique (via un switch à contact comme le Cherry MX ou une membrane) ; de par leur fonctionnement sans contact, les claviers à switchs électro-capacitifs Topre ou les vénérables switchs Honeywell à effet Hall ne présentent pas ce problème et n'ont pas besoin de solution software ou hardware particulière pour le contourner.
 
+&nbsp;
 
 ![](https://i.imgur.com/n3LrTb5.png)
 
@@ -54,6 +56,7 @@ Le nombre de touches pouvant être prises en compte simultanément dépend de de
 
 - xKRO : lorsque x n'est ni 2, ni 6, ni N, on a affaire soit à une matrice complexe, soit à un clavier 6KRO dont le firmware est programmé pour tricher et faire reconnaître plus de 6 touches sans pour autant permettre le NKRO.
 
+&nbsp;
 
 ![](https://i.imgur.com/LXigPa4.png)
 
@@ -77,18 +80,21 @@ En pratique, de multiples problèmes se posent :
 
 Il n'y a donc pas de meilleure solution : s'il est souhaitable de pouvoir utiliser son clavier en NKRO si sa conception ne permet, les cas où un utilisateur sera limité par le 6KRO (6 touches + modifieurs) sont somme toute peu courants et ce dernier mode est le seul permettant de communiquer avec son pc avant d'arriver dans l'OS. Un clavier USB permettant de choisir 6KRO ou NKRO représente la solution la plus flexible, mais elle n'est pas pour autant indispensable.
 
+&nbsp;
 
-- **Transmission des données*
+- **Transmission des données**
 
 Une autre différence notable entre PS/2 et USB réside dans leur façon de transmettre les données: l'USB fonctionne en attente active (*polling*), alors que le PS/2 fonctionne par interruption (*interrupt*). En *attente active*, l'ordinateur auquel le clavier est connecté écoute à intervalles réguliers (par défaut 125 fois par seconde en USB, d'où le *taux de polling* de 125 Hz) si le clavier envoie des données ; à l'inverse, un clavier fonctionnant par *interruption* envoie ses données immédiatement qui sont reçues sans délai par l'ordinateur. 
 
 C'est ce qui fait dire par facilité qu'un clavier PS/2 a moins de latence ou est plus réactif qu'un clavier USB : en PS/2 la frappe est transmise sans délai, alors qu'il peut être de 8 ms en USB (et peut descendre à 1 ms lorsque l'USB fonctionne à 1000 Hz). Si vous pensez que ces quelques millisecondes ont une réelle importance en jeu, commencez par [mesurer votre réactivité](http://www.humanbenchmark.com/tests/reactiontime), et voyez ensuite si ces 8 ms pèsent lourd par rapport à votre propre temps de réaction.
 
+&nbsp;
 
 - **Alimentation électrique**
 
 La dernière différence notable entre PS/2 et USB concerne l'intensité du courant qu'ils sont capables de transmettre : l'interface PS/2 peut fournir 275 mA en 5 V, alors que l'USB 2.0 peut fournir 500 mA (et jusqu'à 900 mA pour l'USB 3.0). Typiquement, un microcontrôleur (et donc un clavier sans rétroéclairage) ne consomme que quelques mA (entre 5 et 20 mA pour un µC AVR), mais un rétroéclairage complet peut consommer bien plus. L'USB est globalement plus adapté pour les claviers rétroéclairés, mais quelques rares claviers proposent une connexion PS/2 pour l'envoi de données avec un connecteur USB à brancher en parallèle (où seuls les contacts d'alimentation sont actifs) pour alimenter le rétroéclairage.
 
+&nbsp;
 
 ![](https://i.imgur.com/5u3kqzM.png)
 
