@@ -86,7 +86,7 @@ Quelles que soient les caractéristiques que vous recherchez, évitez de faire p
 
 Pensez à faire une recherche sur le topic et d'autres sites de passionnés (reddit, geekhack ou deskthority, liens plus bas) et préférez les compte-rendus détaillés aux avis laissés sur les sites marchands ou même les sites d'info qui ne peuvent pas tester les produits qu'ils reçoivent sur la durée et font rarement preuve d'un œil suffisamment critique en la matière. Si vous ne trouvez pas d'infos fiables, posez la question sur le topic, mais gardez en tête qu'à de rares exceptions près, plus une marque table sur une esthétique tapageuse, moins on doit s'attendre à une qualité globale (qualité des plastiques, assemblage, finition, fiabilité) à la hauteur de ce que le prix laisse attendre.
 
-Enfin, si vous désirez choisir un clavier à la qualité reconnue sans y passer des heures, une liste de références est régulièrement mise à jour en [url=http://forum.hardware.fr/hfr/HardwarePeripheriques/Clavier-Souris/unique-claviers-mecaniques-sujet_6902_1.htm#t71975]3e post du topic[/url].
+Enfin, si vous désirez choisir un clavier à la qualité reconnue sans y passer des heures, une liste de références est régulièrement mise à jour dans le [3e post du topic](http://forum.hardware.fr/hfr/HardwarePeripheriques/Clavier-Souris/unique-claviers-mecaniques-sujet_6902_1.htm#t71975).
 
 &nbsp;
 
