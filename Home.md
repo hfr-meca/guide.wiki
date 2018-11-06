@@ -10,7 +10,8 @@ Chez Cherry, les switchs linéaires sont le MX Red et le MX Black ; le Red offre
 
 Leur fonctionnement est représenté ainsi :
 
-![](https://reho.st/gif/78509f92dba513a35515b0aad9d2f12676198c51.gif) ![](https://reho.st/gif/005cbd383c2fac8aaf5282c4c0cca7688284b0fe.gif)
+![Cherry MX Red](https://reho.st/gif/78509f92dba513a35515b0aad9d2f12676198c51.gif) ![Cherry MX Black](https://reho.st/gif/005cbd383c2fac8aaf5282c4c0cca7688284b0fe.gif)
+
 *Switchs linéaires. Animations par Lethal Squirrel sur [geekhack.org](https://geekhack.org/index.php?topic=62946.0)*
 
 On notera que la partie colorée qui glisse contre le contact en métal (le *slider*, au sommet duquel est attachée la touche) est lisse ; c'est la forme de ce slider associée à la résistance du ressort qui détermine le feeling du switch.
