@@ -1,3 +1,5 @@
+<div class="test">CompanyLogo</div>
+
 ![Liens utiles](https://i.imgur.com/vkORltV.png)
 
 &nbsp;
