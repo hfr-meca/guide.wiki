@@ -4,7 +4,7 @@ La plupart des claviers sont construits de la façon suivante : les switchs, cha
 
 La construction avec plaque (*plate-mounted switches*) confère une plus grande rigidité au clavier, ainsi qu'une plus grande stabilité du fait de la masse qu'elle ajoute. Elle impose de dessouder les switchs du PCB en cas de modifications sur ceux-ci (à moins qu'elle ne prévoie des découpes pour une extraction facilitée des switchs, on parle alors de *notched plate*) et tend à accentuer le bruit produit par la frappe (la construction du châssis peut également participer à cet effet de résonance). La construction sans plaque (*PCB-mounted switches*), moins rigide, favorise une sensation de frappe plus souple et permet d'ouvrir les switchs sans les dessouder. La très grande majorité des claviers mécaniques utilisent une plaque, les claviers avec PCB seul sont bien moins courants.
 
-Plus d'informations sur le montage des switchs : [wiki Deskthority](http://deskthority.net/wiki/Switch_mount)
+Plus d'informations sur le montage des switchs : [[Switch_mount](http://deskthority.net/wiki/Switch_mount)] sur le wiki Deskthority
 
 &nbsp;
 
@@ -24,12 +24,11 @@ On distingue principalement trois types de plastiques utilisés pour la fabricat
 
 **Mise à jour 2018** : des progrès dans les méthodes de fabrication des touches permettent aujourd'hui de trouver des touches rétroéclairées fabriquées par double injection : dès lors qu'un clavier en dispose, il permet de bénéficier de touches rétroéclairées durables, et potentiellement de bonne qualité.
 
-&nbsp;
-
 ![Touches ABS](https://reho.st/self/0128adf46bd2dfad3acf0f5b11d06e5918a46725.png)
 
 *ABS fin rétroéclairé (Ducky), ABS épais doubleshot (Cherry), ABS fin doubleshot (Signature Plastics)*
 
+&nbsp;
 
 - **Le PBT** (polybutylène téréphtalate) est moins répandu car plus cher du fait d'un processus de fabrication plus délicat que pour l'ABS. Il a l'avantage d'être bien plus résistant à l'usure, ce qui lui permet, grâce à sa texture souvent légèrement granuleuse au toucher, de ne pas être affecté par le phénomène de "brillance" propre à l'ABS plus lisse (ou de façon très marginale, et après une période d'utilisation bien plus longue). Les touches PBT sont parfois disponibles en PBT fin, mais plus souvent en PBT épais, qui sont plus appréciées du fait de la sonorité plus sourde qu'elles confèrent au clavier.
 
@@ -39,6 +38,7 @@ On distingue principalement trois types de plastiques utilisés pour la fabricat
 
 *PBT épais laser-etched (Leopold)*
 
+&nbsp;
 
 - **Le POM** (polyoxyméthylène, connu aussi sous le nom d'acétal ou de Delrin) est utilisé plus rarement encore que le PBT. Il offre une sensation de frappe sourde similaire au PBT tout en ayant une surface très lisse qui le rend semblable au toucher à de l'ABS usé, ce qui ne l'empêche pas d'être apprécié par certains utilisateurs. Les légendes sont en général *laser-engraved*.
 
