@@ -1,37 +1,87 @@
-![Généralités](https://i.imgur.com/E43GjGX.png)
+![Les switchs](https://i.imgur.com/HYCTawG.png)
 
-Revenus à la mode ces dernières années, notamment à l'aide d'un discours marketing adressé aux joueurs, les claviers mécaniques sont loin d'être une nouveauté : si le [buckling spring d'IBM](http://deskthority.net/wiki/IBM_buckling_spring) fait figure d'ancêtre (Model F en 1981, Model M en 1984), Cherry produit les très populaires [switchs MX](http://deskthority.net/wiki/Cherry_MX) depuis 1983. En dépit de leurs qualités, le prix de ces claviers a conduit à leur remplacement par les claviers à membranes et dômes caoutchouc bien moins chers — une régression sur bien des plans, comme si l'on remplaçait aujourd'hui nos souris optiques par leurs ancêtres à boule. 
+### • Tactile ou linéaire, silencieux ou clicky
+
+C'est LA question obscure que se pose tout premier acheteur de clavier mécanique, notamment ceux pourvu de switchs Cherry MX : quelle couleur de switch choisir ? On distingue principalement deux types de switchs , **linéaires** et **tactiles** ; et parmi ces derniers, certains sont silencieux, certains produisent un clic audible lors de l'appui — tous les linéaires étant silencieux.
+
+Les **switchs linéaires** sont nommés ainsi en raison de la sensation produite : lorsqu'on appuie sur la touche, la résistance à la frappe n'est affectée que par la force du ressort qui augmente graduellement, autrement dit de façon linéaire (plus le ressort est compressé, plus il est dur). Cette augmentation est néanmoins subtile, à tel point que les fabricants de switchs ne fournissent qu'un chiffre (et non pas une plage) pour quantifier cette résistance ; on ne risque donc pas de trouver qu'un switch linéaire devient "trop dur en bout de course" : il sera soit trop dur tout court, soit trop souple, soit offrira une résistance convenable.
+
+Chez Cherry, les switchs linéaires sont le MX Red et le MX Black ; le Red offre une résistance faible (et donc un toucher léger), mesurée à 45 cN, le Black une résistance moyenne, de 60 cN. En comparaison, un clavier à dômes chiclet typique offre une résistance de ~55 cN, et un buckling spring d'IBM autour de 90 cN.
+
+Leur fonctionnement est représenté ainsi :
+
+![](https://reho.st/gif/78509f92dba513a35515b0aad9d2f12676198c51.gif) ![](https://reho.st/gif/005cbd383c2fac8aaf5282c4c0cca7688284b0fe.gif)
+*Switchs linéaires. Animations par Lethal Squirrel sur [geekhack.org](https://geekhack.org/index.php?topic=62946.0)*
+
+On notera que la partie colorée qui glisse contre le contact en métal (le *slider*, au sommet duquel est attachée la touche) est lisse ; c'est la forme de ce slider associée à la résistance du ressort qui détermine le feeling du switch.
 
 
-### • Pourquoi un clavier mécanique ?
+Les **switchs tactiles**, sont quasiment similaires, à l'exception de la forme du slider : une bosse y est présente, ce qui produit lors de la frappe une augmentation de la résistance à mi-course. C'est ce qu'on appelle le "retour tactile" ("feedback", ou encore "bump"). Ce retour tactile **ne produit pas de bruit supplémentaire** par rapport à un switch linéaire : il permet de sentir au toucher le milieu de la course, c'est à dire le point où la frappe a été prise en compte. C'est la raison pour laquelle il est plus facile d'avoir une frappe légère avec un switch tactile (le switch nous fait sentir le point au-delà duquel il n'est plus nécessaire d'appuyer), et que l'on recommande plus généralement (par facilité) ce type de switch à ceux qui écrivent beaucoup.
 
-Le principal défaut d'un clavier à dômes caoutchouc tient à son fonctionnement : comme la touche est maintenue en position haute par le dôme et que le contact n'est établi (et donc la frappe prise en compte) que lorsque celui-ci s'écrase sur la membrane, il faut appuyer relativement fort pour que la touche descende : la frappe est donc fatigante à la longue car résistante et brusque, en plus d'être souvent bruyante — comme le dôme s'écrase, la touche produit un "clac" plus ou moins sonore en arrivant en butée, tandis que la frappe est amortie de façon pâteuse.
+Cherry produit principalement deux switchs de type tactile (trois si l'on compte le Blue qui est un cas à part décrit plus loin) : le MX Brown et le MX Clear, le premier étant le seul disponible en masse dans nos contrées. Le Brown a un ressort de 45 cN (identique au Red) et un bump tactile léger, le Clear a un ressort de 55 cN et un bump tactile plus prononcé.
 
-Ces défauts sont partiellement atténués par les interrupteurs à ciseaux, que l'on trouve sur certains claviers à dômes dits haut de gamme : le mécanisme de ciseaux et des dômes moins durs peuvent rendre la frappe plus souple et moins bruyante, mais il est toujours nécessaire d'appuyer à fond pour que la frappe soit prise en compte ; ceci ajouté à la faible course de la touche (environ 2 mm) participe à rendre la frappe fatigante à la longue.
-
-
-### • Particularités et avantages du mécanique
-
-Les claviers mécaniques ont un fonctionnement différent : en lieu et place d'un dôme en caoutchouc qui s’affaisse d'un coup, on trouve sous chaque touche un **interrupteur (switch)** à la course **progressive**. Si la course de la touche est similaire (en général autour de 4mm avec quelques variations suivant le type de switch), **l'actuation (le point où la frappe est prise en compte)** se produit environ à mi-course ; et comme la résistance de la touche est assurée par un ressort souple, il est tout à fait possible de ne l'enfoncer qu'à moitié, ce qui rend la frappe bien plus légère (et potentiellement silencieuse, lorsque le switch n'émet pas de "clic" mécanique).
+![](https://reho.st/gif/7d554e0f3c1be56e26178235816b05513bf96509.gif)![](https://reho.st/gif/2129d692bd8a61d6597299a76ac4e449f937cd23.gif)
+*Switchs tactiles.*
 
 
-### • Le bruit, une critique infondée ?
+Les **switchs clicky** sont des switchs tactiles dont le slider est en deux parties, et dont la partie mobile va au moment de l'actuation glisser vers le bas et heurter le fond du switch, produisant ainsi ce "clic" caractéristique. Le retour tactile est donc doublé d'un retour sonore.
 
-Une critique récurrente faite aux claviers mécaniques concerne leur bruit : un clavier mécanique serait foncièrement plus bruyant qu'un clavier à dômes. Il faut en fait distinguer deux sources de bruit dans le fonctionnement d'un clavier mécanique :
+Le switch clicky de chez Cherry le plus courant est le MX Blue. Le MX Green en est une version plus dure et plus rare. Le Blue a un ressort de 55 cN, le Green un ressort de 80 cN, ce qui en fait l'un des switchs les plus durs du fabricant et lui confère une sensation de frappe se rapprochant du Buckling Spring, malgré le fait que son slider soit identique au Blue.
 
-- le "clic" produit par le switch lors de l'actuation (prise en compte de la frappe, touche enfoncée à moitié)
-- le "clac" produit par la touche qui arrive en butée (touche enfoncée à fond)
+![Cherry MX Blue](https://reho.st/gif/caf462de5cf45867a438973455053c72dda3310d.gif)
+*Switch à clic.*
 
-Le "clic" ne se produit qu'avec les switchs dits "clicky", comme le MX Blue, le MX Green ou le Buckling Spring. Le "clac" ne se produit que si l'utilisateur tape fort et enfonce ses touches à fond (*bottom out*). Comme un utilisateur de clavier à dômes a l'habitude de taper de cette manière, cette habitude fera qu'il n'utilisera pas son premier clavier mécanique différemment et produira donc ce "clac" caractéristique lors de la frappe, sans tirer parti des caractéristiques citées ci-dessus (course plus souple, actuation à mi-course). S'il paraît dans un premier temps contre-intuitif d'utiliser son clavier en n'appuyant sur les touches qu'"à moitié", il est tout à fait possible avec un peu d'habitude de modifier sa façon de taper pour avoir une frappe plus légère, plus souple et moins fatigante, et par conséquent moins bruyante.
+Il faut noter que ces switchs clicky sont affectés par un phénomène d'[hystérésis](https://fr.wikipedia.org/wiki/Hyst%C3%A9r%C3%A9sis) assez prononcé : après avoir appuyé sur un switch, il faut remonter sensiblement au-dessus du point d'actuation pour qu'une frappe puisse à nouveau être prise en compte. C'est ce qui conduit certains utilisateurs à les déconseiller pour le jeu, où il est parfois intéressant de spammer une touche en "flottant" autour du point d'actuation (répéter un appui très vite sans remonter jusqu'en haut). Ceux qui ont l'habitude de laisser la touche remonter complètement avant d'appuyer à nouveau ne seront cependant pas gênés par ce phénomène.
 
-On notera qu'il est plus aisé de taper de cette façon lorsqu'on dispose d'une technique de frappe un minimum évoluée : taper avec dix doigts permet sans y prêter une attentions particulière d'avoir une frappe plus économe et moins bruyante que taper à quatre ou cinq doigts (les doigts ont moins besoin de bouger, leur mouvement a moins d'amplitude et requiert moins de force). Quelques sessions sur un site gratuit de formation (par exemple http://www.typing.com/) permettent de prendre de bonnes habitudes en quelques semaines ; le quart d'heure quotidien à y consacrer en vaut largement la peine, pour tout type d'utilisateur.
 
-Reste **la frappe en jeu**, où on aura souvent tendance à appuyer à fond. Dans ce cas, si le bruit des touches est réellement gênant pour l'entourage (il pose rarement problème au joueur lui-même), plusieurs solutions existent :
+### • Les copies de switchs Cherry
 
-- les **o-rings** (en fait de simples joints toriques, préférez ceux en silicone à ceux en caoutchouc, moins souples) qui feront quasiment disparaître le "clac" de la touche en butée, au prix d'une baisse des sensations lors de la frappe et d'une légère diminution de la course (on arrive plus vite en butée, qui est plus silencieuse, mais le point d'actuation reste au même niveau, vers 2mm de course). A noter que cette solution ne fera rien contre le "clic" des switchs clicky. Par ailleurs, ne dépensez pas 20€ dans ces o-rings, on en trouve aisément pour quelques $ frais de port inclus dans des e-shops asiatiques, avec pour seule contrepartie une livraison un peu plus longue.
+Comme tout produit ayant du succès, les switchs Cherry MX ont été copiés et sont notamment reproduits par le chinois Kailhua — ils ne sont pas les seuls (on trouve aussi Greetech, qui équipe les derniers claviers Das, Gateron ou encore Gaote) mais ce sont les copies les plus répandues. Si, en absence d'un accord de licence et malgré l'expiration du brevet de Cherry, ces fabricants n'ont pas la possibilité d'utiliser le nom Cherry MX dans leur littérature, ils tirent néanmoins parti de la compatibilité de leurs copies avec les switchs d'origine pour profiter de l'écosystème Cherry (design de PCB, touches, et surtout utilisateurs...) et proposer aux fabricants de clavier une alternative aux MX. 
 
-Pour plus d'informations sur les o-rings, voir les messages de Lpwl [ici](http://forum.hardware.fr/hfr/HardwarePeripheriques/Clavier-Souris/unique-claviers-mecaniques-sujet_6902_973.htm#t870597), [ici](http://forum.hardware.fr/hfr/HardwarePeripheriques/Clavier-Souris/unique-claviers-mecaniques-sujet_6902_976.htm#t870999) et [là](http://forum.hardware.fr/hfr/HardwarePeripheriques/Clavier-Souris/unique-claviers-mecaniques-sujet_6902_978.htm#t871164).
+Certains fabricants de claviers ont l'honnêteté de faire apparaître le nom du fabricant de switch dans leurs fiches techniques (l'acheteur peut donc choisir en connaissance de cause), mais d'autre font preuve de moins d'honnêteté et vont parfois jusqu'à vanter un switch développé spécifiquement par eux-mêmes alors qu'ils utilisent en fait des copies (on peut citer Razer, dont les switchs "maison" ont longtemps porté le logo de Kailh avant d'être fabriqués par Greetech). La pratique est d'autant moins excusable que le prix de ces claviers équipés de switchs copiés est souvent plus élevé que ceux équipés d'authentiques switchs Cherry, le marketing soutenant cette hausse des prix.
 
-- les **pads en feutre** s'installent sous les touches de la mêmes façon et procurent un amortissement plus feutré, variable en fonction de leur épaisseur. Disponibles dans le commerce sous le nom de [Landing pads](url=https://elitekeyboards.com/products.php?sub=access,slpads) chez elitekeyboards.com, on peut aussi les fabriquer soi-même assez simplement : https://forum.hardware.fr/hfr/HardwarePeripheriques/Clavier-Souris/unique-claviers-mecaniques-sujet_6902_1100.htm#t883200
+**Mise à jour 2018 :** poussé par les exigences des utilisateurs, le marché a évolué très vite ces dernières années, à tel point que si Cherry a longtemps été le fabricant de switch favori des *enthusiasts* de nombreuses nouveautés ont été introduites par des fabricants tiers ; si Gateron est toujours apprécié comme alternative à Cherry du fait de ses prix moins élevés et ses sliders au plastique plus lisse conférant une frappe (très légèrement) plus douce, c'est à l'heure actuelle Kailh, initialement connu pour ses copies médiocres de Cherry, qui propose le plus d'innovations, notamment avec ses switchs "Box" (dont la forme du slider limite le léger mouvement latéral des touches) et un nouveau mécanisme d'actuation qui produit un "clic" différent des MX Blue de Cherry
 
-- les **QMX clips**, conçus et fabriqués par GMK, qui ne s'installent pas sous les touches mais par-dessus les switchs ; à l'inverse des deux solutions précédentes, ces accessoires n'amortissent pas simplement la butée mais aussi la remontée de la touche, ce qui procure une atténuation sonore plus aboutie. C'est la solution la plus chère mais aussi la plus aboutie techniquement, et les clips sont par ailleurs plus simples à installer/enlever que les o-rings. Deux variantes existent qui se différencient par leur mode de fixation, pour la plupart des claviers du commerce (dont les switchs sont fixés sur une plaque en acier) c'est la version [plate-mount](url=https://uniqey.net/en/accessories/18/qmx-clips-plate-mount-110-pcs) qu'il faut se procurer ; la version [pcb-mount](url=https://uniqey.net/en/accessories/17/qmx-clips-pcb-mount-110-pcs) n'est compatible qu'avec les claviers dont les switchs sont montés sur un pcb sans plaque en acier en renfort (certaines références Cherry classiques principalement ou des références plus exotiques).
+Par ailleurs, certaines communautés ou vendeurs font produire des switchs selon des spécifications particulières (on peut citer les séries Halo/Hako d'Input:Club) ce qui augmente considérablement la profondeur de l'offre.
+
+Pour un aperçu plus complet (et de riches descriptions techniques) en anglais, voir le guide détaillé d'Input:Club : https://input.club/the-comparative-guide-to-mechanical-switches/
+
+
+### • Le *Buckling Spring* d'IBM
+
+Introduit sur le Model F en 1982, le switch à *buckling spring* (ressort compressé) d'IBM fonctionnait à l'origine avec des contacts capacitifs, avant d'être rapidement décliné sur le Model M qui remplace ceux-ci par une membrane lui permettant d'être plus compact et moins cher. Le Model M sera produit jusqu'en 1990. De divisions en rachats (la division périphériques d'IBM devient Lexmark en 1991, qui cesse de produire le clavier en 1996), la maintenance des vieux claviers IBM et Lexmark est aujourd'hui assurée par Unicomp, fondée par Neil Muyskens qui a racheté les brevets et l'appareil de production à Lexmark, et qui vend aujourd'hui des claviers à buckling spring sous cette enseigne.
+
+Le switch à buckling spring utilise un ressort compressé qui, lorsque la touche est suffisamment enfoncée, ferme un contact placé au-dessus d'une membrane (sur le Model M et dérivés) et vient heurter l'intérieur de l'enveloppe du switch, ce qui produit son clic caractéristique :
+
+![Switch buckling spring d'IBM](http://reho.st/gif/92371aefe6c28f89aa5a7bcf8a51cf0273f5e600.gif)
+
+
+Il s'agit donc d'un switch tactile à clic dont la sensation de frappe est unique, ce qui fait qu'il est encore très apprécié par ceux qui apprécient une frappe sonore ainsi qu'un switch plutôt dur (autour de 90 cN).
+
+Pour plus de détails, vous pouvez consulter [l'article dédié](http://deskthority.net/wiki/IBM_buckling_spring) sur le wiki de deskthority.
+
+
+### • Le switch Topre
+
+Les switchs Topre sont de type électro-capacitifs à dôme caoutchouc : au-dessus des traces de cuivre du pcb sont placés des ressorts recouverts de dômes caoutchouc enfoncés par les touches ; c'est la variation de la capacité électrique du circuit induite par la compression du ressort métallique qui active la frappe. Il s'agit donc de switchs sans contact. Le ressort est très souple et ne sert qu'à faire varier la capacité du circuit, l'essentiel de la résistance est fournie par le dôme en caoutchouc qui procure une frappe tactile, le point de résistance (bump) se trouvant au début de la frappe, plus haut donc que sur les MX tactiles. Une fois ce point dépassé le switch donne l'impression de s'enfoncer tout seul, ce qui procure une frappe sans fatigue, contrairement aux dômes caoutchouc classiques. La frappe produit un "thock" sonore souvent apprécié, mais le switch Topre existe aussi en version silencieuse (amortie). La dureté de ces switchs peut varier de 35 cN à 55 cN.
+
+![Switch Topre](http://reho.st/gif/1ca9d071692c90f63a3ecb0f4a8cf339d20b9fa9.gif)
+*Source [Topre](http://www.topre.co.jp/en/products/elec/keyboards/features.html).*
+
+Plus de détails sur le [wiki de deskthority](http://deskthority.net/wiki/Topre_switch).
+
+
+### • Les switchs Alps & Matias
+
+La société Alps a produit de nombreux types de switchs pour claviers depuis 1983, notamment les [*complicated Alps*](http://deskthority.net/wiki/Alps_SKCL/SKCM_series) (séries SKCL, linéaires, et SKCM, tactiles & clicky) puis les [*simplified Alps*](http://deskthority.net/wiki/Alps_SKBL/SKBM_series) (SBKL linéaires et SKBM tactiles & clicky) à partir de 1996. A l'instar des Cherry MX, ils conservent la même taille et la même fixation pour les touches malgré un nombre important de variantes. Ils ont été utilisés notamment sur les claviers Apple, Dell ou Acer. 
+
+Suite à l'arrêt de la production de ces switchs en 2012, le fabricant de claviers Matias a mis au point un clone des Alps SKBM (dénommé simplement [*Matias switch*](http://deskthority.net/wiki/Matias_switch)) en version linéaire, clicky et tactile pour pouvoir continuer de les utiliser sur ses claviers. Ils sont compatibles avec l'ensemble des touches Alps produites depuis les années 80.
+
+
+### • Les switchs Omron
+
+Plus connu pour ses microswitchs, Omron fabrique également des switchs pour claviers depuis la fin des années 80, notamment des copies d'Alps ([série B3G-S](http://deskthority.net/wiki/Omron_B3G-S_series)). Une collaboration avec Logitech a été l'occasion de concevoir un nouveau switch, le [Romer-G](http://deskthority.net/wiki/Romer-G) initialement proposé uniquement dans sa variante tactile, avec un point d'actuation à 1.5 mm (0.5 mm plus haut que les Cherry MX, sur lesquels il se situe à 2 mm), ce qui l'apparente à un MX Brown avec un bump tactile un peu plus haut. Sa conception permet de laisser passer la lumière des LEDs de rétroéclairage au centre du keycap (et non à sa périphérie comme sur les Cherry MX). 
+
+Une variante linéaire a par la suite été introduite, toujours en exclusivité sur les claviers Logitech. Plus de détails sur le site du constructeur : https://www.logitechg.com/en-us/innovation/mechanical-switches.html (le GX Blue montré sur cette page est une copie du Cherry MX Blue qui ne partage pas la conception des Romer-G).
+
+Le Romer-G dispose d'une monture propriétaire et ne permet donc pas d'accueillir des touches prévues pour d'autres familles de switchs, ce qui empêche de remplacer celles fournies avec le clavier et de profiter du riche écosystème Cherry.
