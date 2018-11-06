@@ -26,7 +26,7 @@ Les différences principales, signalées en rouge, sont les suivantes :
 
 Comme les noms de ces dispositions l'indiquent (cf. liens wiki plus haut), l'ANSI est une disposition trouvée principalement sur les claviers américains, et l'ISO sur les claviers européens.
 
-La dispositions physique étant établie, encore faut-il savoir quelle touche correspond à quelle caractère, et c'est à ce stade que l'on doit aborder...
+La dispositions physique étant établie, encore faut-il savoir quel caractère correspond à quelle touche, et c'est là qu'intervient...
 
 
 ### • La disposition logique : ne dites plus "azerty" ou "qwerty"
