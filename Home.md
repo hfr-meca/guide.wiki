@@ -65,7 +65,7 @@ Lorsque cette disposition est sélectionnée, les caractères propres au frança
 - "+i pour avoir ï
 - '+espace pour l'apostrophe
 
-![Disposition US International](https://reho.st/view/self/66a1be423e6a260ab708a515fbcc95f06c3b1af5.png)
+![Disposition US International](https://reho.st/self/66a1be423e6a260ab708a515fbcc95f06c3b1af5.png)
 
 Les caractères en rouge indiquent ce qui obtenu en combinaison avec la touche Alt de droite (AltGr sur un azerty), les caractères en rouge (?) sont des touches mortes qui se combinent avec la lettre suivante (comme le ^ sur la disposition azerty).
 
