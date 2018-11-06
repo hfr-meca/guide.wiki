@@ -26,7 +26,9 @@ On trouve des claviers de toutes les tailles (et maintenant [de toutes les forme
 
 Il n'y a pas de standard établi concernant ces formats, on trouve donc couramment des variations en fonction des fabricants, par exemple le 65% de plus en plus populaire (aussi large que le 75% mais pas plus haut que le 60%).
 
-- Les **formats ergonomiques** : très variés, ils abandonnent souvent le décalage latéral (*stagger*) des rangées de touches hérité des claviers de machines à écrire et visent souvent à favoriser une position plus naturelle des mains.
+&nbsp;
+
+• Les **formats ergonomiques** : très variés, ils abandonnent souvent le décalage latéral (*stagger*) des rangées de touches hérité des claviers de machines à écrire et visent souvent à favoriser une position plus naturelle des mains.
 
 L'Ergodox:
 
