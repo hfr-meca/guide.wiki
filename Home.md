@@ -78,8 +78,9 @@ Du fait d'une concurrence toujours plus accrue, les constructeurs rivalisent d'i
 
 - **repose-poignet** : il mériterait un chapitre à lui entier, mais sachez d'abord qu'un repose-poignet s'utilise idéalement en y reposant le bas de la paume ; y appuyer ses poignets, au repos ou — pire — en tapant/jouant, c'est s'assurer des problèmes futurs au niveau du canal carpien. Par ailleurs, un repose-poignet ne remplacera jamais une position correcte face à son bureau — si vous y reposez vos avant-bras et que vos poignets sont plus hauts que vos coudes, c'est que votre chaise est trop basse, ou votre bureau trop haut. Si vraiment en dépit d'une position correcte un repose-poignet vous est nécessaire et que le clavier que vous visez en est dépourvu, on en trouve dans différents matériaux (mousse, cuir, bois), différentes tailles et pour différents prix (10-40€) qui peuvent être utilisés avec n'importe quel clavier : un repose-poignet intégré au clavier n'est donc pas indispensable.
 
+&nbsp;
 
-• **Qualité de fabrication & fiabilité**
+### • Qualité de fabrication & fiabilité
 
 Quelles que soient les caractéristiques que vous recherchez, évitez de faire passer la qualité de l'ensemble au dernier plan. Comme dit plus haut, la course à l'originalité et la concurrence sur un secteur de niche, mais que les constructeurs souhaitent justement élargir, en amène beaucoup à investir plus en marketing et sponsoring qu'en contrôle qualité. Même des marques généralement sérieuses et aux produits apparemment robustes peuvent sortir des claviers peu fiables — typiquement, un châssis séduisant en aluminium ne présage en rien de la fiabilité de l'électronique du clavier. Renseignez-vous donc bien sur la fiabilité de ce que vous voulez acheter (et par ailleurs la promesse d'un retour facile en SAV n'est pas une excuse pour vendre un mauvais produit). 
 
