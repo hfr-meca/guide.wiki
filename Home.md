@@ -1,95 +1,124 @@
-![Comment choisir un clavier](https://i.imgur.com/aJxVnXS.png)
+![Anatomie d'un clavier](https://i.imgur.com/nIXEHc4.png)
+
+La plupart des claviers sont construits de la façon suivante : les switchs, chacun surmonté d'une touche (*keycap*), sont insérés sur une plaque (*plate* en anglais), la plupart du temps en acier, plus rarement en aluminium ou en plastique, dans laquelle des découpes sont effectuées pour y insérer les switchs. L'ensemble est placé sur un PCB (circuit imprimé) sur lequel se trouve l'électronique nécessaire à son fonctionnement (diodes, résistances, LEDs, microcontrôleur et sortie USB). L'ensemble est ensuite placé dans un châssis, la plupart du temps en plastique (ABS, parfois recouvert d'un revêtement "peau de pêche"), parfois en aluminium ou acrylique dans le cas de séries spéciales.
+
+La construction avec plaque (*plate-mounted switches*) confère une plus grande rigidité au clavier, ainsi qu'une plus grande stabilité du fait de la masse qu'elle ajoute. Elle impose de dessouder les switchs du PCB en cas de modifications sur ceux-ci (à moins qu'elle ne prévoie des découpes pour une extraction facilitée des switchs, on parle alors de *notched plate*) et tend à accentuer le bruit produit par la frappe (la construction du châssis peut également participer à cet effet de résonance). La construction sans plaque (*PCB-mounted switches*), moins rigide, favorise une sensation de frappe plus souple et permet d'ouvrir les switchs sans les dessouder. La très grande majorité des claviers mécaniques utilisent une plaque, les claviers avec PCB seul sont bien moins courants.
+
+Plus d'informations sur le montage des switchs : [wiki Deskthority](http://deskthority.net/wiki/Switch_mount)
 
 &nbsp;
 
-### • Le Marketing
+![Touches/keycaps](https://i.imgur.com/8Hz9fEG.png)
 
-Plus qu'une réhabilitation, les claviers mécaniques ont connu ces dernières années un véritable retour en vogue, pour le meilleur comme pour le pire : un certain nombre de constructeurs ont pris pour cible le "gamer" et la communication s'est établie en grande partie sur des caractéristiques susceptibles de lui plaire (rétroéclairage, look agressif, macros et programmation, le tout saupoudré de jargon technique souvent peu informatif), à grand renfort de publicité et de sponsoring dans l'e-sport, et en misant souvent plus sur un design tape-à-l’œil et une liste de fonctionnalités longue comme le bras au dépend de ce qui a fait la réputation des claviers mécaniques — la solidité et la fiabilité. 
+Les touches ont une certaine importance : elles sont l'interface entre nos doigts et les switchs , et influent tout autant que ces derniers sur la sensation de frappe. Leur matériau et la façon dont les légendes sont inscrites déterminent leur durabilité.
 
-C'est ainsi qu'on se retrouve parfois avec des jouets à l'esthétique vaguement flatteuse mais de qualité médiocre à presque 200€ là où d'autres constructeurs proposent des claviers mécaniques de bien meilleure qualité pour la moitié du prix. Et si ceux-ci accrochent parfois moins l’œil car plus sobres, cette sobriété leur évite au moins de se démoder, et vous de vouloir en changer au bout d'un an, quand après le rétroéclairage RGB on aura introduit la dernière feature révolutionnaire et donc indispensable dont tout le monde se sera lassé au bout de six mois. Les constructeurs de périphériques (écran, clavier, souris) ont semble-t-il trouvé le créneau pour jouer eux aussi de la fuite en avant à l’œuvre au niveau du hardware (cartes graphique notamment), il appartient à chacun de décider de suivre le mouvement ou de faire un choix plus durable.
+![Matériaux](https://i.imgur.com/dDmeeRK.png)
 
-Cette mise en garde passée, venons-en au fait : **comment, dans la jungle actuelle de références, choisir son clavier** ? A ce stade, vous devriez avoir une idée plus précise de ce que le marché a à offrir, mais voici un récapitulatif des points à considérer pour sélectionner les références qui s'offrent à vous :
+On distingue principalement trois types de plastiques utilisés pour la fabrication de touches pour claviers mécaniques : l'ABS, le PBT et le POM.
 
-&nbsp;
+- **L'ABS** (acrylonitrile butadiène styrène) est le matériau le plus courant, disponible en plusieurs épaisseurs ; les touches en ABS fin sont les plus faciles (et les moins chères) à fabriquer, et donc les plus répandues. Les touches en ABS fin offrent la sensation de frappe la plus basique (la moins valorisée), tandis que celles en ABS épais sont en général d'une qualité supérieure et sont plus appréciées du fait de la sonorité plus sourde qu'elles confèrent à la frappe. Une critique récurrente à l'encontre des touches en ABS concerne leur tendance à "briller", plus précisément à voir leur texture se lisser du fait du contact répété avec les doigts, ce qui peut donner au bout de quelques mois (quelques semaines dans le pire des cas) l'impression désagréable que leur surface est grasse en permanence.
 
-### • Le type de switch
+Leurs légendes peuvent être *pad-printed*, *laser-etched*/*laser-engraved*, *doubleshot* ou *uv-printed* (voir plus bas). A de très rares exceptions près, les touches en ABS fin sont les seules à permettre d'avoir des légendes rétroéclairées, ce qui oblige l'utilisateur à devoir choisir entre avoir des légendes rétroéclairées [i]ou[/i] des touches de qualité.
 
-C'est la première question à se poser : quel switch désirez-vous utiliser ? Dans l'absolu, il n'y a pas de règles fixes, en dépit des guides recommandant un type de switch précis pour chaque usage : tout est question de goût et surtout d'habitude, et il est fort probable que vous apprécierez autant un type de switch qu'un autre, même si les raisons sont différentes. 
+**Mise à jour 2018** : des progrès dans les méthodes de fabrication des touches permettent aujourd'hui de trouver des touches rétroéclairées fabriquées par double injection : dès lors qu'un clavier en dispose, il permet de bénéficier de touches rétroéclairées durables, et potentiellement de bonne qualité.
 
-Puisqu'il faut bien faire un choix, on peut garder ces quelques règles en tête :
+![Touches ABS](https://reho.st/self/0128adf46bd2dfad3acf0f5b11d06e5918a46725.png)
 
-- si vous désirez un retour tactile et auditif lors de la frappe, qui rappelle le cliquetis des salles de rédaction, le MX Blue est pour vous. Voire un clavier en Buckling Spring. Si au contraire vous souhaitez un clavier le moins bruyant possible, il vous reste à choisir entre tactile et linéaire.
+*ABS fin rétroéclairé (Ducky), ABS épais doubleshot (Cherry), ABS fin doubleshot (Signature Plastics)*
 
-- le switch tactile répond au besoin des touch-typists (dactylos) de sentir que la frappe a été prise en compte sans atteindre la butée et prend tout son sens avec une technique de frappe précise et rapide (qui peut s'acquérir relativement vite avec un peu d'effort).
 
-- le switch linéaire procure une sensation différente, puisque le switch ne "répond" pas : il faut s'habituer à son toucher et à sa résistance (parfois faible dans le cas du MX Red) pour savoir jusqu'où l'enfoncer juste assez pour que la frappe soit prise en compte sans aller en butée. Ceci dit, si le "clac" en bout de course ne vous dérange pas, rien ne vous empêche de taper avec une frappe plus franche. Par ailleurs, l'absence de bump tactile peut procurer à ce type de switch un répondant plus nerveux en jeu.
+- **Le PBT** (polybutylène téréphtalate) est moins répandu car plus cher du fait d'un processus de fabrication plus délicat que pour l'ABS. Il a l'avantage d'être bien plus résistant à l'usure, ce qui lui permet, grâce à sa texture souvent légèrement granuleuse au toucher, de ne pas être affecté par le phénomène de "brillance" propre à l'ABS plus lisse (ou de façon très marginale, et après une période d'utilisation bien plus longue). Les touches PBT sont parfois disponibles en PBT fin, mais plus souvent en PBT épais, qui sont plus appréciées du fait de la sonorité plus sourde qu'elles confèrent au clavier.
 
-Dans tous les cas, on trouve de nombreuses personnes pour qui, contrairement aux règles qu'on pense établies, écrire sur un clavier en MX Red (linéaire) est bien plus plaisant qu'avec des MX Brown (tactiles), ou qui préfèrent le Blue (tactile clicky) au Red pour jouer : il n'y a donc pas switch mauvais en soi pour tel ou tel usage, et si vous n'avez jamais encore utilisé un clavier mécanique, n'importe quel switch vous demandera de toute façon un petit temps d'adaptation.
+Les légendes peuvent être *dyesub* ou *laser-etched*/*engraved*, le *doubleshot* est possible mais bien moins aisé à fabriquer (le PBT tend à se rétracter en se refroidissant, son moulage est plus contraignant que l'ABS) donc moins répandu.
 
-&nbsp;
+![Touches PBT](http://reho.st/self/78f93a745b905645290bf9ae9e94118c169a05a2.png)
 
-### • Le format
+*PBT épais laser-etched (Leopold)*
 
-Une question pas forcément évidente : de quelle taille de clavier avez-vous besoin ? 
 
-- un clavier full size prendra plus de place mais sera l'unique choix valable si vous avez un besoin impératif du pavé numérique pour travailler, à moins de disposer d'un numpad séparé (qui offre l'avantage de pouvoir se placer à droite ou à gauche du clavier).
+- **Le POM** (polyoxyméthylène, connu aussi sous le nom d'acétal ou de Delrin) est utilisé plus rarement encore que le PBT. Il offre une sensation de frappe sourde similaire au PBT tout en ayant une surface très lisse qui le rend semblable au toucher à de l'ABS usé, ce qui ne l'empêche pas d'être apprécié par certains utilisateurs. Les légendes sont en général *laser-engraved*.
 
-- un clavier TKL sera plus compact tout en sacrifiant un minimum de touches ; beaucoup des références existant en full size sont également déclinées en TKL, même si des références sont introduites en TKL uniquement.
+D'autres plastiques peuvent être utilisés, comme le PVC, utilisé abondamment par Dell, HP, Logitech et d'autres. Par ailleurs, certaines touches peuvent être réalisés en petite série en résine, en bois, voire en métal (zinc notamment), qui valent plus pour leur esthétique que pour leur apport à la sensation de frappe.
 
-- un clavier compact vous demandera un léger temps d'adaptation du fait des touches supprimées distribuées sur des combinaisons (Fn+1 pour F1 par exemple), mais ce format reste le choix ultime pour qui souhaite un clavier facile à transporter ou qui prenne le moins de place possible ; à noter qu'ils sont tout autant appréciés par des programmeurs que par des joueurs, et que le fait qu'ils conservent une taille de touche standard évite de devoir adapter sa frappe.
 
-Quoi qu'il en soit, gardez à l'esprit qu'on n'achète pas un nombre de touches mais un format, une ergonomie, et qu'un TKL ou un 60% vendu au prix d'un full size n'est pas une arnaque en soi.
+![Les légendes](https://i.imgur.com/rvzYVel.png)
 
-&nbsp;
+Les légendes (lettres, symboles...) peuvent être inscrites sur les touches de diverses façons, certaines plus économiques et souvent moins durables, d'autres plus coûteuses donc moins fréquentes mais plus pérennes. On peut distinguer les techniques suivantes :
 
-### • La disposition
+- **Pad printing** : c'est la solution la moins chère et la plus fréquente : de l'encre est simplement appliquée sur la surface de la touche, parfois protégée par un point de vernis qui fait ressembler l'ensemble à une décalcomanie. C'est la méthode de marquage la plus répandue sur les claviers à dômes ou ciseaux (et qu'on trouve également sur des claviers mécaniques, par exemple chez Filco, qui vernit toute la surface de la touche), qui a pour défaut d'être la plus fragile (susceptible à l'usure) et de se sentir sous les doigts. 
 
-De façon intuitive, la disposition choisie dépendra de la langue que vous utilisez couramment, mais comme dit plus haut rien ne vous empêche d'utiliser un clavier ANSI (US) pour taper en français, tant que vous êtes capable de vous adapter aux différences entre ce qui est écrit sur la touche et le caractère effectivement interprété par l'OS (ce qui n'a rien de compliqué, c'est une simple habitude à prendre). 
+- **Dye sublimation** : impression réalisée à très haute température qui donne une légende imprimée en profondeur dans la touche, qui est donc inusable et insensible au toucher. La très haute température requise pour cette opération la rend impraticable sur de l'ABS, dont la température de fusion est inférieure à celle du PBT, qui est donc le seul matériau à bénéficier de cette technique. Par ailleurs, ce procédé ne peut produire une légende de couleur plus claire que la touche : les légendes doivent obligatoirement être plus foncées que celles-ci, ce qui limite les schémas de couleurs possibles. On peut noter cependant que certains fabricants proposent maintenant un procédé d'impression inversée (*reverse dye-sub*) qui colore non pas la légende mais la surface de la touche qui l'entoure, ce qui permet d'avoir une légende plus claire que le reste de la touche et autorise des schémas de couleurs jusque-là inédits avec cette méthode d'impression.
 
-Il est à noter que si vous désirez tirer parti de l'écosystème Cherry MX (touches de remplacement...), c'est l'ANSI qui vous offrira la plus grande latitude : la plupart des keysets disponibles le sont uniquement pour la disposition ANSI, le choix de keysets ISO étant particulièrement limité.
+- **Doubleshot** ou "*doubleshot injection molding*", moulage à double injection : chaque touche est réalisée en deux étapes, en premier lieu la légende est moulée avec une armature, puis le reste de la touche est moulé par-dessus ([démonstration en vidéo](https://www.youtube.com/watch?v=GOpj2Zgk710)). La légende ainsi moulée dans l'épaisseur de la touche est inusable et insensible au toucher. Ce procédé est généralement effectué sur de l'ABS (fin ou épais), s'étend depuis quelques années au PBT, et permet n'importe quelle combinaison de couleurs pour la touche et la légende.
 
-&nbsp;
+- **Laser engraving** : les légendes sont gravées au laser, parfois laissées telles quelles (et donc très discrètes), parfois remplies d'encre dont la couleur contraste avec celle de la touche, qui peut se décolorer au fil du temps. On parle alors de touche "engraved & infilled".
 
-### • Rétroéclairage
+- **Laser etching** : un autre type de marquage au laser qui ne grave pas la légende, mais chauffe suffisamment la surface de la touche pour changer sa couleur et parfois sa texture. Le procédé permet de créer des légendes gris foncé sur des touches claires, ou des légendes gris clair (ou ocre) sur des touches foncées. La couleur des légendes ainsi produites est moins contrastée que ce que d'autres procédés permettent d'obtenir, et la durabilité, généralement moyenne, varie d'un fabricant à un autre. 
 
-Une fonctionnalité qui a gagné en popularité ces dernières années, pour le meilleur comme pour le pire ; mais si on peut débattre de l'intérêt de rétroéclairages façon arc en ciel, un rétroéclairage sobre a une utilité indiscutable dans certaines situations (même si les puristes argueront de l'inutilité de regarder son clavier lorsqu'on connaît sa disposition, ce en quoi ils n'auront pas tort). Quelques recommandations :
+- **UV printing** : une impression à très haute résolution sur les touches, qui sont ensuite recouvertes d'un vernis séchant aux UV. C'est une méthode assez peu répandue, et dont les résultats (vibrance des couleurs, altération de la texture du matériau et durabilité) varient selon les fabricants. Par ailleurs, elle ne semble actuellement proposée que sur de l'ABS fin, ce qui peut expliquer le manque d'intérêt pour cette technique dès lors qu'elle n'est pas réalisée sur de touches de qualité.
 
-- vérifiez que le rétroéclairage est réglable en intensité : un éclairage trop puissant dans une pièce sombre vous fatiguera très vite les yeux
+- **UV coating** : au sens strict, c'est l'application d'un vernis séchant aux UV comme étape de finition/protection. Dans le jargon des fabricants et vendeurs, c'est une caractéristique de certaines touches rétroéclairées : les touches sont réalisées en plastique translucide, peintes, puis les légendes sont gravées au laser pour révéler le plastique translucide qui laissera passer le rétroéclairage. La surface de la touche est ensuite protégée par un vernis UV comme décrit plus haut. En règle générale, les touches rétroéclairées sont réalisées uniquement en ABS fin et leur surface peinte + vernie leur confine une texture plus lisse que de l'ABS classique (et donc la sensations que la surface est grasse, ce qui est souvent perçu comme un défaut).
 
-- choisissez une couleur appropriée : le rouge, le vert ou l'orange sont bien moins fatigants pour la rétine que le bleu ou les LEDs "UV" (en fait un bleu tirant sur le violet — qu'on ne trouve heureusement que très rarement sur les claviers), qui peuvent entraîner une fatigue oculaire rapide même à basse luminosité. Le mauve/rose et le blanc sont en général bien tolérés également, même s'ils ont une composante de bleu.
+Plus d'informations et de photos sur le [wiki Deskthority](http://deskthority.net/wiki/Keycap_printing)
 
-- Du fait de leur méthode de fabrication (plastique translucide recouvert de peinture puis gravé au laser), les touches des claviers rétroéclairés voient parfois leur lettrage s'user plus vite que des touches opaques marquées via d'autres méthodes. Certains "traitements UV" appliqués par le fabricant (en fait, un simple vernis) aident à prévenir l'usure. C'est un problème qui semble de moins en moins fréquent, mais pensez à vous renseigner sur la durabilité des touches du modèle que vous visez s'il est rétroéclairé.
 
-**Mise à jour 2018** : une proportion de plus en plus large de claviers rétroéclairés de qualité sont vendus avec des touches à double injection aux légendes translucides, ce qui permet de laisser passer le rétroéclairage tout en bénéficiant de légendes virtuellement inusables. Pensez à vérifier si c'est le cas sur la référence qui vous intéresse.
+![Le profil](https://i.imgur.com/Dpr8Vrq.png)
 
-&nbsp;
+Toutes les touches n'ont pas la même forme : leur hauteur ou leur angle (autrement dit leur profil) ont une certains incidence sur la sensation et le confort de frappe. Par ailleurs toutes les touches d'un même profil ne sont donc pas interchangeables : chaque rangée a souvent une forme différente (hauteur et angle), qui permet d'étager le sommet de chaque rangée à partir de switchs alignés sur le même plan :
 
-### • Fonctionnalités diverses
+![Etagement d'un profil OEM](http://reho.st/medium/self/40fe3569953bb3219d50ad96cbb99c6123e0b85e.jpg)
 
-Du fait d'une concurrence toujours plus accrue, les constructeurs rivalisent d'idées pour distinguer leurs produits ; parfois en misant sur le design, parfois sur des fonctionnalités supplémentaires, dont il est bien entendu qu'elles vous sont forcément indispensable. Voici un aperçu de ce que vous pouvez trouver, et en quoi leur importance est variable :
+- le **profil OEM** (en photo ci-dessus) est de très loin le plus courant, on le retrouve sur la quasi totalité de la production de claviers, quel que soit le type de switch utilisé. Les touches sont considérées comme moyennement hautes, ont un sommet cylindrique (creusé dans une dimension), et confèrent une courbure moyenne à la surface de frappe.
 
-- **macros** : souvent entre cinq et dix touches sur le côté gauche, qui requièrent une couche logicielle pour les programmer et les activer dans les programmes définis. Si c'est une fonctionnalité qui peut être pratique, AutoHotkey est une excellente alternative qui permet de programmer des macros et de les assigner à n'importe quelle touche ou combinaison dans n'importe quelle application, est gratuit et léger, et vous permet de réutiliser les touches non assignées dans tel ou tel jeu sans avoir à disposer de macros qui limiteront votre choix et rendront votre clavier plus encombrant. Un guide pour débutants avec AHK est disponible ici : [ajouter lien](/)
+- le **profil Cherry** : initialement limité aux claviers Cherry et aux touches fabriquées par GMK (qui a racheté une partie de l'appareil de production de Cherry), il est aujourd'hui également copié par certains fabricants asiatiques (Gateron/EnjoyPBT notamment, les touches concernées sont alors explicitement signalées par le vendeur comme étant en "Cherry profile"). Le profil Cherry est un peu moins haut que l'OEM, la courbure est similaire et le sommet des touches également cylindrique.
 
-- **ports USB** : peut avoir son utilité pour brancher épisodiquement un périphérique mobile, mais en l'absence d'un connecteur d'alimentation dédié vous serez limité au courant que le port USB auquel le clavier est branché peut fournir (500 mA en USB 2.0) moins ce que le clavier lui-même consomme (de 20 mA à bien plus s'il est rétroéclairé). Un hub USB intégré au clavier peut être intéressant pour dépanner mais sera moins utile que le même intégré à un écran, ou même un hub indépendant posé sur votre bureau. Par ailleurs, les claviers disposant de ports USB supplémentaires sont souvent dotés d'un câble plus épais et/ou rigide.
+- le **Stepsculpture 2** : très proche du profil Cherry, utilisé majoritairement sur les claviers Leopold, certains Varmilo (qui a acquis l'outillage lorsque sous-traitant pour Leopold) et claviers à switchs Topre.
 
-- **ports audio** : encore des câbles qui traînent sur le bureau : à chacun de voir si les ports audio en façade du boitier ne sont pas plus pratiques.
+- le profil **DCS** de Signature Plastics est également proche du profil Cherry, disponible pour les switchs MX.
 
-- **touches multimédia** et molette de volume : très pratiques pour les premières, plus dispensable et surtout très peu courante pour la seconde, mais surtout rappelez-vous que toute application multimédia décente vous permet de réassignez des raccourcis actifs sans que l'application soit en focus, ce qui vous dispense de requérir absolument ces raccourcis multimédia. Par ailleurs, là encore  AutoHotkey permet d'assigner à n'importe quel clavier des commandes multimédia globales si besoin.
+- le profil **SA** de Signature Plastics est un profil très haut dont le sommet des touches est sphérique (creusé dans deux dimensions : le sommet de la touche forme une cuvette).
 
-- **repose-poignet** : il mériterait un chapitre à lui entier, mais sachez d'abord qu'un repose-poignet s'utilise idéalement en y reposant le bas de la paume ; y appuyer ses poignets, au repos ou — pire — en tapant/jouant, c'est s'assurer des problèmes futurs au niveau du canal carpien. Par ailleurs, un repose-poignet ne remplacera jamais une position correcte face à son bureau — si vous y reposez vos avant-bras et que vos poignets sont plus hauts que vos coudes, c'est que votre chaise est trop basse, ou votre bureau trop haut. Si vraiment en dépit d'une position correcte un repose-poignet vous est nécessaire et que le clavier que vous visez en est dépourvu, on en trouve dans différents matériaux (mousse, cuir, bois), différentes tailles et pour différents prix (10-40€) qui peuvent être utilisés avec n'importe quel clavier : un repose-poignet intégré au clavier n'est donc pas indispensable.
+- le profil **DSA** de Signature Plastics est un profil bas, également de type sphérique, et plat (tous les rangs sont de la même hauteur), ce qui le rend très adapté aux dispositions non-standard (ErgoDox, ...) qui imposent de déplacer des touches d'une rangée à l'autre par rapport aux dispositions standard (ANSI US, ISO FR, etc.).
 
-&nbsp;
+- le profil **XDA**, de conception récente, partage les caractéristiques du DSA mais les parois de la touche sont plus épaisses. Plus de détails : https://www.massdrop.com/talk/887/xda-keycaps-a-new-keycap-profile
 
-### • Qualité de fabrication & fiabilité
+![Comparaison de= différents profils](http://reho.st/self/e92f97366dd1154d87356156c90c0ada3e1169fc.png)
 
-Quelles que soient les caractéristiques que vous recherchez, évitez de faire passer la qualité de l'ensemble au dernier plan. Comme dit plus haut, la course à l'originalité et la concurrence sur un secteur de niche, mais que les constructeurs souhaitent justement élargir, en amène beaucoup à investir plus en marketing et sponsoring qu'en contrôle qualité. Même des marques généralement sérieuses et aux produits apparemment robustes peuvent sortir des claviers peu fiables — typiquement, un châssis séduisant en aluminium ne présage en rien de la fiabilité de l'électronique du clavier. Renseignez-vous donc bien sur la fiabilité de ce que vous voulez acheter (et par ailleurs la promesse d'un retour facile en SAV n'est pas une excuse pour vendre un mauvais produit). 
+Enfin, certains claviers ont un profil identique sur chaque rangée et utilisent une plaque courbe pour donner son inclinaison au clavier, comme les claviers à buckling spring d'IBM (approximation) :
 
-Pensez à faire une recherche sur le topic et d'autres sites de passionnés (reddit, geekhack ou deskthority, liens plus bas) et préférez les compte-rendus détaillés aux avis laissés sur les sites marchands ou même les sites d'info qui ne peuvent pas tester les produits qu'ils reçoivent sur la durée et font rarement preuve d'un œil suffisamment critique en la matière. Si vous ne trouvez pas d'infos fiables, posez la question sur le topic, mais gardez en tête qu'à de rares exceptions près, plus une marque table sur une esthétique tapageuse, moins on doit s'attendre à une qualité globale (qualité des plastiques, assemblage, finition, fiabilité) à la hauteur de ce que le prix laisse attendre.
+![Courbure de la surface de frappe d'un clavier à buckling spring](http://reho.st/self/3d56e244bcab8289d44702bb5d253b95865c97b0.png)
 
-Enfin, si vous désirez choisir un clavier à la qualité reconnue sans y passer des heures, une liste de références est régulièrement mise à jour dans le [3e post du topic](http://forum.hardware.fr/hfr/HardwarePeripheriques/Clavier-Souris/unique-claviers-mecaniques-sujet_6902_1.htm#t71975).
+Photos des différents profils par Jacobolus sur [[Geekhack](https://geekhack.org/index.php?topic=68550.0)] (plus de profils visibles dans le lien)
+Plus de détails sur l'identification des rangées : [[Keyboard_profile](http://deskthority.net/wiki/Keyboard_profile)] sur le wiki Deskthority
 
-&nbsp;
 
-<p align="center">
-<sub><a href="index.html">retour au sommaire</a> | suite : <a href="06-anatomie.html">Anatomie d'un clavier</a></sub>
-</p>
+![Monture, fixation des touches](https://i.imgur.com/S8h2FJB.png)
+
+La monture d'une touche est sa partie qui lui permet d'être fixée sur le switch. Chaque type de switch a sa propre monture, il est donc par exemple impossible d'installer des touches avec monture Cherry MX sur un IBM Model M (switch à buckling spring).
+
+On peut occasionnellement trouver des adaptateurs pour utiliser un certain type de touche sur un switch d'un type différent, souvent au prix de compromis (hauteur de l'ensemble plus importante, moindre stabilité des touches) qui rendent la production de tels adaptateurs peu fréquente et peu attractive.
+
+Une solution plus aboutie mais plus coûteuse consiste à modifier un switch pour lui permettre d'y adapter des touches d'un type différent : quelques fabricants ont commencé à proposer des claviers Topre compatibles avec les touches pour Cherry MX (et qui sont en conséquence incompatibles avec les touches pourvues de monture Topre), tendance qui pourrait se poursuivre avec d'autres types de touches , la compatibilité avec l'écosystème Cherry MX étant désirable en raison du nombre de keysets disponibles pour cette monture.
+
+Plus d'informations et de photos : [[Keycap_mount](http://deskthority.net/wiki/Keycap_mount)] sur le wiki Deskthority
+
+
+![Remplacer ses touches](https://i.imgur.com/mnri5MU.png)
+
+On peut enlever ou remplacer les touches de la plupart des claviers mécaniques, mais ceux pourvus de Cherry MX bénéficient de l'offre la plus vaste. Elle est bien plus limitée pour les autres types de switchs : Unicomp est le seul vendeur à proposer des touches neuves pour claviers Buckling Spring, Realforce a cessé la fabrication de keysets pour switches Topre, et Matias est le seul à vendre des touches neuves compatibles avec les switchs Alps. Pour ces types de switchs, le marché de l'occasion est souvent la source la plus intéressante.
+
+Par ailleurs, la disposition des touches du clavier a une importance particulière : la plupart des keysets vendus sont prévus pour s'adapter à un clavier ANSI en disposition "standard", calquée sur celle des Filco Majestouch, dont voici une représentation en version ANSI (les touches de la partie droite du clavier, non représentée, ne sont que très rarement sujettes à variation) :
+
+![Disposition standard du bloc alpha](https://i.imgur.com/3Thh0YY.png)
+
+Ce qui définit cette disposition comme "standard" est la taille des touches du rang inférieur : trois touches de 1,25u de large (1u représentant la largeur d'une touche carrée), une barre espace de 6.25u et quatre autres touches de 1,25u.
+
+La disposition suivante est considérée comme non-standard de par la différence de taille des touches du même rang (modifieurs de 1, 1,25 et 1,5u, barre espace de 6,5u) qui empêche d'y utiliser des touches standard (1,25u et 6,25u) :
+
+![Exemple de disposition non standard](https://i.imgur.com/Vvgl7FU.png)
+
+La même règle s'applique pour les claviers ISO, la plupart des rares keysets ISO de remplacement ayant la même disposition du rang inférieur (en plus de disposer des touches propres à l'ISO). Un clavier ISO avec un rang inférieur non-standard cumule par contre les handicaps, et il sera très compliqué de remplacer ses touches par un keyset homogène (à moins qu'il n'ait spécifiquement été produit pour couvrir le plus grand nombre de dispositions possible, ce qui est de plus en plus courant, quoique toujours très variable, sur les keysets fabriqués à demande d'une communauté ou d'un vendeur).
+
+Outre l'occasion, il y a deux façons de se procurer des touches de claviers : l'achat d'un keyset dans le commerce, et les commandes groupées de membres d'un forum auprès d'un fabricant. Les keysets disponibles en vente directe sont ceux qui offrent le moins d'options : la quasi-totalité des sets sont au format standard sans touches supplémentaires pour s'adapter à des variations de layout, et la très grande majorité d'entre eux n'est disponible qu'en ANSI ; les rares keysets disponibles en ISO sont soit [i]blank [/i](sans légendes), soit avec des légendes anglaises ou nordiques, l'azerty étant quasiment inexistant.
+
+L'élaboration de keysets par des membres de forums et leur fabrication sur demande par les fabricants permet de prévoir des touches supplémentaires pour s'adapter à des variations de layouts, si celles-ci sont assez populaires. Par ailleurs, ces commandes permettent de se procurer des keysets très différents de ce qu'on trouve dans le commerce, que ce soit au niveau des matériaux utilisés, du profil des touches, de la méthode d'impression des légendes ou des couleurs utilisées ; ils sont donc souvent l'occasion de se procurer un keyset unique.
