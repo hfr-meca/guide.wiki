@@ -44,7 +44,7 @@ Et ainsi de suite. Pour plus d'infos sur les différentes variantes, cf. [wikipe
 
 ### • Langue et OS
 
-Il est à noter que la disposition physique ou logique d'un clavier ne présume en rien des caractères qu'il peut envoyer à un pc : un clavier n'envoie que des codes de touches (*scancodes*) qui sont ensuite interprétés par l'OS, c'est donc **la disposition choisie dans l'OS** (dans les options régionales/de langue) qui importe. Autrement dit, vous pouvez tout à fait utiliser ce genre de combinaisons :
+Il est à noter que la disposition physique ou logique d'un clavier ne présume en rien des caractères qu'il peut envoyer à un pc : un clavier n'envoie que des codes de touches (*scancodes*) qui sont ensuite interprétés par l'OS, c'est donc **la disposition choisie dans l'OS** (dans les options régionales/de langue) qui détermine l'association entre touches et caractères. Autrement dit, vous pouvez tout à fait utiliser ce genre de combinaisons :
 
 - un clavier ANSI pour taper en azerty (mais vous perdrez alors la 105e touche, à droite du Shift gauche, le <> sur le clavier français, qu'il vous faudra réassigner de façon logicielle d'une manière ou d'une autre)
 - un clavier ISO-FR pour taper en qwerty (anglais ou américain, auquel cas vous aurez une touche en "trop")
