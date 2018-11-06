@@ -2,15 +2,15 @@
 
 On trouve des claviers de toutes les tailles (et maintenant [de toutes les formes](http://ergodox.org/)), avec un nombre variable de touches. Concernant les tailles, on peut distinguer trois familles :
 
-### • Le **full size** : c'est le clavier standard avec pavé numérique et toutes ses touches (105 en Europe, 104 aux US).
+• Le **full size** : c'est le clavier standard avec pavé numérique et toutes ses touches (105 en Europe, 104 aux US).
 
 ![](https://i.imgur.com/S5HYkO4.png)
 
-### • Le **TKL** ou TenKeyLess : le même, sans pavé numérique. Il a l'avantage de prendre moins de place sur le bureau et de permettre de moins écarter les bras lors d'un usage avec la souris, notamment lors de jeux, ce qui peut permettre une posture plus naturelle (décalage latéral moins important) et moins de fatigue au niveau des épaules.
+• Le **TKL** ou TenKeyLess : le même, sans pavé numérique. Il a l'avantage de prendre moins de place sur le bureau et de permettre de moins écarter les bras lors d'un usage avec la souris, notamment lors de jeux, ce qui peut permettre une posture plus naturelle (décalage latéral moins important) et moins de fatigue au niveau des épaules.
 
 ![](https://i.imgur.com/MYkYlvP.png)
 
-### • Les **formats compacts** : tout ce qui est moins grand qu'un TKL. 
+• Les **formats compacts** : tout ce qui est moins grand qu'un TKL. 
 
 - Le **60%** ne comprend que le bloc principal d'un clavier (sans les touches F- ni le bloc directionnel), toutes les touches supprimées se trouvant sur un deuxième *layer*, c'est à dire la plupart du temps accessibles via une combinaison avec Fn. 
 
@@ -36,3 +36,8 @@ A noter que pour les claviers mécaniques, le format choisi ne change rien à la
 
 Le format détermine donc principalement le nombre de touches que vous aurez à votre disposition et la place que prendra votre clavier sur votre bureau. Pour savoir de quelle façon les caractères sont agencés dessus, il faut s'intéresser à leur disposition, ou leur *layout*.
 
+&nbsp;
+
+<p align="center">
+<sub><a href="index.html">retour au sommaire</a> | suite : <a href="04-layout.html">Le *layout* : disposition des touches et des caractères</a></sub>
+</p>
