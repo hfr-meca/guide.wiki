@@ -131,3 +131,9 @@ La même règle s'applique pour les claviers ISO, la plupart des rares keysets I
 Outre l'occasion, il y a deux façons de se procurer des touches de claviers : l'achat d'un keyset dans le commerce, et les commandes groupées de membres d'un forum auprès d'un fabricant. Les keysets disponibles en vente directe sont ceux qui offrent le moins d'options : la quasi-totalité des sets sont au format standard sans touches supplémentaires pour s'adapter à des variations de layout, et la très grande majorité d'entre eux n'est disponible qu'en ANSI ; les rares keysets disponibles en ISO sont soit [i]blank [/i](sans légendes), soit avec des légendes anglaises ou nordiques, l'azerty étant quasiment inexistant.
 
 L'élaboration de keysets par des membres de forums et leur fabrication sur demande par les fabricants permet de prévoir des touches supplémentaires pour s'adapter à des variations de layouts, si celles-ci sont assez populaires. Par ailleurs, ces commandes permettent de se procurer des keysets très différents de ce qu'on trouve dans le commerce, que ce soit au niveau des matériaux utilisés, du profil des touches, de la méthode d'impression des légendes ou des couleurs utilisées ; ils sont donc souvent l'occasion de se procurer un keyset unique.
+
+&nbsp;
+
+<p align="center">
+<sub><a href="index.html">retour au sommaire</a> | suite : <a href="06.1-anatomie-elec.html">Anatomie d'un clavier</a></sub>
+</p>
