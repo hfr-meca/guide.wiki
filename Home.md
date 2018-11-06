@@ -12,6 +12,8 @@ Plus d'informations sur le montage des switchs : [wiki Deskthority](http://deskt
 
 Les touches ont une certaine importance : elles sont l'interface entre nos doigts et les switchs , et influent tout autant que ces derniers sur la sensation de frappe. Leur matériau et la façon dont les légendes sont inscrites déterminent leur durabilité.
 
+&nbsp;
+
 ![Matériaux](https://i.imgur.com/dDmeeRK.png)
 
 On distingue principalement trois types de plastiques utilisés pour la fabrication de touches pour claviers mécaniques : l'ABS, le PBT et le POM.
@@ -21,6 +23,8 @@ On distingue principalement trois types de plastiques utilisés pour la fabricat
 Leurs légendes peuvent être *pad-printed*, *laser-etched*/*laser-engraved*, *doubleshot* ou *uv-printed* (voir plus bas). A de très rares exceptions près, les touches en ABS fin sont les seules à permettre d'avoir des légendes rétroéclairées, ce qui oblige l'utilisateur à devoir choisir entre avoir des légendes rétroéclairées [i]ou[/i] des touches de qualité.
 
 **Mise à jour 2018** : des progrès dans les méthodes de fabrication des touches permettent aujourd'hui de trouver des touches rétroéclairées fabriquées par double injection : dès lors qu'un clavier en dispose, il permet de bénéficier de touches rétroéclairées durables, et potentiellement de bonne qualité.
+
+&nbsp;
 
 ![Touches ABS](https://reho.st/self/0128adf46bd2dfad3acf0f5b11d06e5918a46725.png)
 
@@ -40,6 +44,7 @@ Les légendes peuvent être *dyesub* ou *laser-etched*/*engraved*, le *doublesho
 
 D'autres plastiques peuvent être utilisés, comme le PVC, utilisé abondamment par Dell, HP, Logitech et d'autres. Par ailleurs, certaines touches peuvent être réalisés en petite série en résine, en bois, voire en métal (zinc notamment), qui valent plus pour leur esthétique que pour leur apport à la sensation de frappe.
 
+&nbsp;
 
 ![Les légendes](https://i.imgur.com/rvzYVel.png)
 
@@ -59,8 +64,9 @@ Les légendes (lettres, symboles...) peuvent être inscrites sur les touches de 
 
 - **UV coating** : au sens strict, c'est l'application d'un vernis séchant aux UV comme étape de finition/protection. Dans le jargon des fabricants et vendeurs, c'est une caractéristique de certaines touches rétroéclairées : les touches sont réalisées en plastique translucide, peintes, puis les légendes sont gravées au laser pour révéler le plastique translucide qui laissera passer le rétroéclairage. La surface de la touche est ensuite protégée par un vernis UV comme décrit plus haut. En règle générale, les touches rétroéclairées sont réalisées uniquement en ABS fin et leur surface peinte + vernie leur confine une texture plus lisse que de l'ABS classique (et donc la sensations que la surface est grasse, ce qui est souvent perçu comme un défaut).
 
-Plus d'informations et de photos sur le [wiki Deskthority](http://deskthority.net/wiki/Keycap_printing)
+Plus d'informations et de photos : [[Keycap_printing](http://deskthority.net/wiki/Keycap_printing)] sur le wiki Deskthority
 
+&nbsp;
 
 ![Le profil](https://i.imgur.com/Dpr8Vrq.png)
 
@@ -89,8 +95,10 @@ Enfin, certains claviers ont un profil identique sur chaque rangée et utilisent
 ![Courbure de la surface de frappe d'un clavier à buckling spring](http://reho.st/self/3d56e244bcab8289d44702bb5d253b95865c97b0.png)
 
 Photos des différents profils par Jacobolus sur [[Geekhack](https://geekhack.org/index.php?topic=68550.0)] (plus de profils visibles dans le lien)
+
 Plus de détails sur l'identification des rangées : [[Keyboard_profile](http://deskthority.net/wiki/Keyboard_profile)] sur le wiki Deskthority
 
+&nbsp;
 
 ![Monture, fixation des touches](https://i.imgur.com/S8h2FJB.png)
 
@@ -102,6 +110,7 @@ Une solution plus aboutie mais plus coûteuse consiste à modifier un switch pou
 
 Plus d'informations et de photos : [[Keycap_mount](http://deskthority.net/wiki/Keycap_mount)] sur le wiki Deskthority
 
+&nbsp;
 
 ![Remplacer ses touches](https://i.imgur.com/mnri5MU.png)
 
