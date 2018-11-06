@@ -18,9 +18,11 @@ ISO:
 
 Les différences principales, signalées en rouge, sont les suivantes :
 
-• L'ANSI dispose de **104** touches (en format complet avec pavé numérique, 87 en TKL), l'ISO de **105** touches (88 en TKL).
-• Le Shift gauche de l'ANSI (2,25u de large) est réduit à une touche de 1,25u de large pour laisser place à la 105e touche de l'ISO.
-• La touche Entrée de l'ANSI est horizontale et surmontée d'une touche plus large (de 1,5u), l'Entrée de l'ISO est verticale et la touche complémentaire (1u) se trouve sur le rang inférieur.
+- L'ANSI dispose de **104** touches (en format complet avec pavé numérique, 87 en TKL), l'ISO de **105** touches (88 en TKL).
+
+- Le Shift gauche de l'ANSI (2,25u de large) est réduit à une touche de 1,25u de large pour laisser place à la 105e touche de l'ISO.
+
+- La touche Entrée de l'ANSI est horizontale et surmontée d'une touche plus large (de 1,5u), l'Entrée de l'ISO est verticale et la touche complémentaire (1u) se trouve sur le rang inférieur.
 
 Comme les noms de ces dispositions l'indiquent (cf. liens wiki plus haut), l'ANSI est une disposition trouvée principalement sur les claviers américains, et l'ISO sur les claviers européens.
 
