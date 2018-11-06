@@ -16,7 +16,7 @@ ISO:
 
 ![Disposition ISO](https://i.imgur.com/gt8hFCS.png)
 
-Les différences principales sont les suivantes :
+Les différences principales, signalées en rouge, sont les suivantes :
 
 • L'ANSI dispose de **104** touches (en format complet avec pavé numérique, 87 en TKL), l'ISO de **105** touches (88 en TKL).
 • Le Shift gauche de l'ANSI (2,25u de large) est réduit à une touche de 1,25u de large pour laisser place à la 105e touche de l'ISO.
