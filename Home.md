@@ -20,7 +20,7 @@ Dans une matrice, comme plusieurs touches partagent un lien (ligne ou colonne) v
 
 ![](http://reho.st/gif/33bba91d42b0cc589422918c98d3e59a11e244cf.gif)
 
-Dans ce schéma, les cas 1, 2, 3 et 4 ne posent pas de problèmes : le contrôleur active chaque colonne une par une en y envoyant un courant et vérifie pour chacune sur quelles lignes celui-ci ressort (cette opération réalisée successivement sur l'ensemble des colonnes constitue un [i]scan[/i] de la matrice, qui est réalisé plusieurs centaines de fois par secondes), et est capable de différencier chacune des touches pressées simultanément.
+Dans ce schéma, les cas 1, 2, 3 et 4 ne posent pas de problèmes : le contrôleur active chaque colonne une par une en y envoyant un courant et vérifie pour chacune sur quelles lignes celui-ci ressort (cette opération réalisée successivement sur l'ensemble des colonnes constitue un *scan* de la matrice, qui est réalisé plusieurs centaines de fois par secondes), et est capable de différencier chacune des touches pressées simultanément.
 
 Dans le cas numéro 5, du fait de l'agencement électrique des touches, la pression de F, G et B conduit le courant (qui circule librement dans n'importe quelle direction tant qu'il y a continuité électrique) à passer par V et donc le contrôleur à détecter de façon erronée un appui sur cette touche. C'est cette détection d'un appui inexistant qu'on appelle **ghosting**.
 
