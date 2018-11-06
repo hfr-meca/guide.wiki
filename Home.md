@@ -2,7 +2,7 @@
 
 ### • Tactile ou linéaire, silencieux ou clicky
 
-^ (test)
+This sentence^ (has a superscript with multiple words)
 
 C'est LA question obscure à laquelle est confronté tout premier acheteur de clavier mécanique, notamment ceux pourvu de switchs Cherry MX : quelle couleur de switch choisir ? On distingue principalement deux types de switchs , **linéaires** et **tactiles** ; et parmi ces derniers, certains sont silencieux, certains produisent un clic audible lors de l'appui — tous les linéaires étant silencieux.
 
