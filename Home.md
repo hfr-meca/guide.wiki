@@ -135,5 +135,5 @@ L'élaboration de keysets par des membres de forums et leur fabrication sur dema
 &nbsp;
 
 <p align="center">
-<sub><a href="index.html">retour au sommaire</a> | suite : <a href="06.1-anatomie-elec.html">Anatomie d'un clavier</a></sub>
+<sub><a href="index.html">retour au sommaire</a> | suite : <a href="06.2-anatomie-elec.html">Anatomie d'un clavier</a></sub>
 </p>
