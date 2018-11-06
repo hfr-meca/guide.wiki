@@ -105,3 +105,9 @@ Appliqué à un clavier, ce phénomène entraîne la prise en compte de plusieur
 Par exemple, Cherry indique pour ses switchs MX un temps de *bounce* inférieur ou égal à 5 ms ; en conséquence, la plupart des firmwares de claviers les utilisant prévoient un *debounce* de 7-10 ms, qui délaie d'autant la prise en compte effective de la frappe (délai insensible en pratique). En cas de switch défectueux ayant des contacts produisant plus de chatter que ce que le firmware est programmé pour empêcher, il faudra soit augmenter le *debounce* du firmware (ce que les claviers permettent très rarement), soit remplacer le switch fautif par un autre.
 
 Par nature, les switchs sans contact, par exemple les switchs capacitifs Topre, ne sont pas affectés par ce problème.
+
+&nbsp;
+
+<p align="center">
+<sub><a href="index.html">retour au sommaire</a> | suite : <a href="07-logiciels.html">Logiciels</a></sub>
+</p>
