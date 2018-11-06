@@ -21,7 +21,8 @@ On notera que la partie colorée qui glisse contre le contact en métal (le *sli
 
 Cherry produit principalement deux switchs de type tactile (trois si l'on compte le Blue qui est un cas à part décrit plus loin) : le MX Brown et le MX Clear, le premier étant le seul disponible en masse dans nos contrées. Le Brown a un ressort de 45 cN (identique au Red) et un bump tactile léger, le Clear a un ressort de 55 cN et un bump tactile plus prononcé.
 
-![](https://reho.st/gif/7d554e0f3c1be56e26178235816b05513bf96509.gif)![](https://reho.st/gif/2129d692bd8a61d6597299a76ac4e449f937cd23.gif)
+![Cherry MX Brown](https://reho.st/gif/7d554e0f3c1be56e26178235816b05513bf96509.gif)![Cherry MX Clear](https://reho.st/gif/2129d692bd8a61d6597299a76ac4e449f937cd23.gif)
+
 *Switchs tactiles.*
 
 
