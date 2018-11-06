@@ -42,7 +42,7 @@ Quoi qu'il en soit, gardez à l'esprit qu'on n'achète pas un nombre de touches 
 
 &nbsp;
 
-### • Disposition
+### • La disposition
 
 De façon intuitive, la disposition choisie dépendra de la langue que vous utilisez couramment, mais comme dit plus haut rien ne vous empêche d'utiliser un clavier ANSI (US) pour taper en français, tant que vous êtes capable de vous adapter aux différences entre ce qui est écrit sur la touche et le caractère effectivement interprété par l'OS (ce qui n'a rien de compliqué, c'est une simple habitude à prendre). 
 
