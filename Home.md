@@ -1,6 +1,7 @@
 # 8. Liens
 ![Liens utiles](https://i.imgur.com/vkORltV.png)
 
+
 &nbsp;
 
 - [geekhack.org](https://geekhack.org/), forum nord-américain, où s'organisent fréquemment diverses commandes groupées (anglais)
