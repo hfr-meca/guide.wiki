@@ -1,49 +1,76 @@
-![Les formats](https://i.imgur.com/MlrBR6x.png)
+![](https://i.imgur.com/X0jlkyt.png)
 
-On trouve des claviers de toutes les tailles (et maintenant [de toutes les formes](http://ergodox.io/)), avec un nombre variable de touches. Concernant les tailles, on peut distinguer trois familles :
+Il y a deux façons de décrire la disposition (le *layout*) des touches d'un clavier : la disposition **physique* et la disposition **logique**. Ces deux notions sont complémentaires.
 
-• Le **full size** : c'est le clavier standard avec pavé numérique et toutes ses touches (105 en Europe, 104 aux US).
+### • disposition physique : ANSI et ISO
 
-![](https://i.imgur.com/S5HYkO4.png)
+La **disposition physique** correspond à la façon dont les touches sont agencées les unes par rapport aux autres, indépendamment des lettres/caractères qui y sont associées. On distingue principalement deux dispositions physiques , l'[**ANSI**](http://fr.wikipedia.org/wiki/American_National_Standards_Institute]) et l'[**ISO**](http://fr.wikipedia.org/wiki/Organisation_internationale_de_normalisation) (on trouve aussi le [**JIS**](http://fr.wikipedia.org/wiki/Japanese_Industrial_Standard]), qui n'est courant qu'au Japon. Voici la façon dont elles sont agencées :
 
-&nbsp;
+**ANSI:**
 
-• Le **TKL** ou TenKeyLess : le même, sans pavé numérique. Il a l'avantage de prendre moins de place sur le bureau et de permettre de moins écarter les bras lors d'un usage avec la souris, notamment lorsqu'on joue, ce qui autorise une posture plus naturelle et moins de fatigue au niveau des épaules.
-
-![](https://i.imgur.com/MYkYlvP.png)
+![Disposition ANSI](https://i.imgur.com/LaUkKb8.png)
 
 &nbsp;
 
-• Les **formats compacts** : tout ce qui est moins grand qu'un TKL. 
+**ISO:**
 
-\- Le **60%** ne comprend que le bloc principal d'un clavier (sans les touches F- ni le bloc directionnel), toutes les touches supprimées se trouvant sur un deuxième *layer*, c'est à dire la plupart du temps accessibles via une combinaison avec Fn. 
+![Disposition ISO](https://i.imgur.com/gt8hFCS.png)
 
-![](https://reho.st/self/e1ead65fe857d32701d63f23145b61ffa2477b6e.png)
+Les différences principales sont les suivantes :
 
-\- Les **75%** sont des 60% avec touches F- et des touches fléchées accolées au bloc principal.
+• L'ANSI dispose de **104** touches (en format complet avec pavé numérique, 87 en TKL), l'ISO de **105** touches (88 en TKL).
+• Le Shift gauche de l'ANSI (2,25u de large) est réduit à une touche de 1,25u de large pour laisser place à la 105e touche de l'ISO.
+• La touche Entrée de l'ANSI est horizontale et surmontée d'une touche plus large (de 1,5u), l'Entrée de l'ISO est verticale et la touche complémentaire (1u) se trouve sur le rang inférieur.
 
-![](https://i.imgur.com/Alk6zFv.png)
+Comme les noms de ces dispositions l'indiquent (cf. liens wiki plus haut), l'ANSI est une disposition trouvée principalement sur les claviers américains, et l'ISO sur les claviers européens.
 
-Il n'y a pas de standard établi concernant ces formats, on trouve donc couramment des variations en fonction des fabricants, par exemple le 65% de plus en plus populaire (aussi large que le 75% mais pas plus haut que le 60%).
+La dispositions physique étant établie, encore faut-il savoir quelle touche correspond à quelle caractère, et c'est à ce stade que l'on doit aborder...
 
-&nbsp;
 
-• Les **formats ergonomiques** : très variés, ils abandonnent souvent le décalage latéral (*stagger*) des rangées de touches hérité des claviers de machines à écrire et visent souvent à favoriser une position plus naturelle des mains.
+### • La disposition logique : ne dites plus "azerty" ou "qwerty"
 
-L'Ergodox:
+La **disposition logique** correspond à la répartition des caractères sur les touches du clavier : c'est là qu'on parle d'*azerty*, de *qwerty* voire de *qwertz* ou de *qzerty*, mais ces appellations ont le défaut d'être vagues et d'entretenir une certaine confusion : le qwerty US est différent du qwerty UK qui a une touche en plus, l'azerty belge est différent de l'azerty français... Pour éviter cette confusion, il vaut mieux, lorsqu'on parle de la disposition d'un clavier, donner son appellation complète, c'est à dire sa disposition physique et logique : 
 
-![](https://i.imgur.com/VcMxVty.png)
+- ISO FR pour l'azerty français
+- ISO BE pour l'azerty belge
+- ISO DE pour le qwertz allemand
+- ISO UK pour le qwerty britannique (105 touches)
+- ANSI US pour le qwerty américain (104 touches) ou plus simplement ANSI (il n'en existe pas de variantes régionales comme pour l'ISO)
 
-Le format 40% ortholinéaire :
+Et ainsi de suite. Pour plus d'infos sur les différentes variantes, cf. [wikipedia](http://en.wikipedia.org/wiki/Keyboard_layout#QWERTY-based_layouts_for_Latin_script]).
 
-![](https://i.imgur.com/5LczRHR.png)
 
-A noter que pour les claviers mécaniques, le format choisi ne change rien à la taille des touches ni à leur espacement : si vous prenez un clavier 60% avec switchs MX et le comparez à un full size, vous remarquerez que ses touches ne seront pas plus petites ni plus serrées : il y en a juste moins, et souvent agencées différemment.
+### • Langue et OS
 
-Le format détermine donc principalement le nombre de touches que vous aurez à votre disposition et la place que prendra votre clavier sur votre bureau. Pour savoir de quelle façon les caractères sont agencés dessus, il faut s'intéresser à leur disposition, ou leur *layout*.
+Il est à noter que la disposition physique ou logique d'un clavier ne présume en rien des caractères qu'il peut envoyer à un pc : un clavier n'envoie que des codes de touches (*scancodes*) qui sont ensuite interprétés par l'OS, c'est donc **la disposition choisie dans l'OS** (dans les options régionales/de langue) qui importe. Autrement dit, vous pouvez tout à fait utiliser ce genre de combinaisons :
+
+- un clavier ANSI pour taper en azerty (mais vous perdrez alors la 105e touche, à droite du Shift gauche, le <> sur le clavier français, qu'il vous faudra réassigner de façon logicielle d'une manière ou d'une autre)
+- un clavier ISO-FR pour taper en qwerty (anglais ou américain, auquel cas vous aurez une touche en "trop")
+
+![[:arthoung31:2]](https://forum-images.hardware.fr/images/perso/2/arthoung31.gif) Les variantes régionales de l'ISO ne régissent que les caractères **imprimés sur les touches** (les légendes), qui sont purement indicatifs : au niveau matériel, un ISO d'une région est similaire à tout autre ISO et envoie toujours les mêmes codes à l'OS, qui les interprétera différemment selon la langue choisie dans l'OS. 
+
+
+### Un cas particulier : l'US International
+
+Si on peut, comme suggéré ci-dessus, utiliser une disposition azerty avec un clavier ANSI, il existe un layout dédié au format ANSI (104 touches) qui permet d'entrer tout ce dont un habitué de l'ISO FR a besoin, notamment les caractères accentués : c'est la disposition **US International**, à sélectionner dans les paramètres de langue de l'OS. 
+
+Lorsque cette disposition est sélectionnée, les caractères propres au français peuvent être réalisés comme suit :
+
+- '+e ou Alt Gr + e pour avoir é
+- `+e pour avoir è
+- `+u pour avoir ù
+- '+c ou ou Alt Gr + , pour avoir ç
+- "+i pour avoir ï
+- '+espace pour l'apostrophe
+
+![Disposition US International](https://reho.st/view/self/66a1be423e6a260ab708a515fbcc95f06c3b1af5.png)
+
+Les caractères en rouge indiquent ce qui obtenu en combinaison avec la touche Alt de droite (AltGr sur un azerty), les caractères en rouge (?) sont des touches mortes qui se combinent avec la lettre suivante (comme le ^ sur la disposition azerty).
+
+Pour les grands habitués de l'azerty, un tel changement d'habitude peut [etre pqrticuli7re;ent frustrqnt. Mais les avantages de cette disposition peuvent valoir la peine de s'y adapter — elle permet notamment de taper Ç, É ou À très facilement, sans besoin de combinaisons du type Alt+0199. Par ailleurs, cette disposition est bien plus propice à l'écriture de code (voyez la position des {[<>]}), et avoir un clavier ANSI vous permettra de profiter d'un maximum de keysets différents, là où l'utilisation de l'ISO complique significativement le remplacement de ses touches (plus de détails dans la section 6).
 
 &nbsp;
 
 <p align="center">
-<sub><a href="index.html">retour au sommaire</a> | suite : <a href="04-layout.html">Le <i>layout</i> : disposition des touches et des caractères</a></sub>
+<sub><a href="index.html">retour au sommaire</a> | suite : <a href="05-comment-choisir.html">Comment choisir un clavier</a></sub>
 </p>
