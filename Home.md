@@ -1,6 +1,6 @@
 ![Les formats](https://i.imgur.com/MlrBR6x.png)
 
-On trouve des claviers de toutes les tailles (et maintenant [de toutes les formes](http://ergodox.org/)), avec un nombre variable de touches. Concernant les tailles, on peut distinguer trois familles :
+On trouve des claviers de toutes les tailles (et maintenant [de toutes les formes](http://ergodox.io/)), avec un nombre variable de touches. Concernant les tailles, on peut distinguer trois familles :
 
 • Le **full size** : c'est le clavier standard avec pavé numérique et toutes ses touches (105 en Europe, 104 aux US).
 
