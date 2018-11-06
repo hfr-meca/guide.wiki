@@ -45,5 +45,5 @@ Le format détermine donc principalement le nombre de touches que vous aurez à 
 &nbsp;
 
 <p align="center">
-<sub><a href="index.html">retour au sommaire</a> | suite : <a href="04-layout.html">Le *layout* : disposition des touches et des caractères</a></sub>
+<sub><a href="index.html">retour au sommaire</a> | suite : <a href="04-layout.html">Le <i>layout</i> : disposition des touches et des caractères</a></sub>
 </p>
