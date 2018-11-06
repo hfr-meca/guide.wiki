@@ -2,7 +2,7 @@
 
 ### • Tactile ou linéaire, silencieux ou clicky
 
-C'est LA question obscure que se pose tout premier acheteur de clavier mécanique, notamment ceux pourvu de switchs Cherry MX : quelle couleur de switch choisir ? On distingue principalement deux types de switchs , **linéaires** et **tactiles** ; et parmi ces derniers, certains sont silencieux, certains produisent un clic audible lors de l'appui — tous les linéaires étant silencieux.
+C'est LA question obscure à laquelle est confronté tout premier acheteur de clavier mécanique, notamment ceux pourvu de switchs Cherry MX : quelle couleur de switch choisir ? On distingue principalement deux types de switchs , **linéaires** et **tactiles** ; et parmi ces derniers, certains sont silencieux, certains produisent un clic audible lors de l'appui — tous les linéaires étant silencieux.
 
 Les **switchs linéaires** sont nommés ainsi en raison de la sensation produite : lorsqu'on appuie sur la touche, la résistance à la frappe n'est affectée que par la force du ressort qui augmente graduellement, autrement dit de façon linéaire (plus le ressort est compressé, plus il est dur). Cette augmentation est néanmoins subtile, à tel point que les fabricants de switchs ne fournissent qu'un chiffre (et non pas une plage) pour quantifier cette résistance ; on ne risque donc pas de trouver qu'un switch linéaire devient "trop dur en bout de course" : il sera soit trop dur tout court, soit trop souple, soit offrira une résistance convenable.
 
