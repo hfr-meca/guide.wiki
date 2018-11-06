@@ -24,4 +24,8 @@ Si vous décidez d'ajouter ou de déplacer des accents, veillez à bien les conf
 
 - **[AutoHotkey](http://ahkscript.org/download/)** est un programme à la fois très léger et très puissant qui vous permet de réassigner des touches, exécuter des scripts (du plus simple au plus complexe) ou encore programmer des macros. La configuration est réalisées via un script (fichier texte) modifiable à la volée et le programme doit tourner en tâche de fond pour que les modifications soient prises en compte, ce qui ne doit pas poser problème étant donné sa légèreté. Il peut être désactivé très aisément si nécessaire, et ses modifications peuvent être actives en permanence ou seulement dans certains programmes. Un tutoriel simplifié est disponible **[ici](http://forum.hardware.fr/hfr/HardwarePeripheriques/Clavier-Souris/unique-claviers-mecaniques-sujet_6902_492.htm#t810896)**.
 
+&nbsp;
 
+<p align="center">
+<sub><a href="index.html">retour au sommaire</a> | suite : <a href="08-liens.html">Les formats</a></sub>
+</p>
