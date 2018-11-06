@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/X0jlkyt.png)
 
-Il y a deux façons de décrire la disposition (le *layout*) des touches d'un clavier : la disposition **physique* et la disposition **logique**. Ces deux notions sont complémentaires.
+Il y a deux façons de décrire la disposition (le *layout*) des touches d'un clavier : la disposition **physique** et la disposition **logique**. Ces deux notions sont complémentaires.
 
 ### • disposition physique : ANSI et ISO
 
