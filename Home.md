@@ -31,6 +31,7 @@ Cherry produit principalement deux switchs de type tactile (trois si l'on compte
 Le switch clicky de chez Cherry le plus courant est le MX Blue. Le MX Green en est une version plus dure et plus rare. Le Blue a un ressort de 55 cN, le Green un ressort de 80 cN, ce qui en fait l'un des switchs les plus durs du fabricant et lui confère une sensation de frappe se rapprochant du Buckling Spring, malgré le fait que son slider soit identique au Blue.
 
 ![Cherry MX Blue](https://reho.st/gif/caf462de5cf45867a438973455053c72dda3310d.gif)
+
 *Switch à clic.*
 
 Il faut noter que ces switchs clicky sont affectés par un phénomène d'[hystérésis](https://fr.wikipedia.org/wiki/Hyst%C3%A9r%C3%A9sis) assez prononcé : après avoir appuyé sur un switch, il faut remonter sensiblement au-dessus du point d'actuation pour qu'une frappe puisse à nouveau être prise en compte. C'est ce qui conduit certains utilisateurs à les déconseiller pour le jeu, où il est parfois intéressant de spammer une touche en "flottant" autour du point d'actuation (répéter un appui très vite sans remonter jusqu'en haut). Ceux qui ont l'habitude de laisser la touche remonter complètement avant d'appuyer à nouveau ne seront cependant pas gênés par ce phénomène.
