@@ -12,6 +12,7 @@ Ici, pour connecter 30 switchs, on a besoin non pas de 30 entrées/sorties mais 
 
 Si cet arrangement en matrice permet d'économiser le nombre d'entrées/sorties du contrôleur, elle pose néanmoins d'autres problèmes, et c'est là qu'intervient notamment la notion de **ghosting**. 
 
+;nbsp;
 
 ![](https://i.imgur.com/SCJwIMc.png)
 
