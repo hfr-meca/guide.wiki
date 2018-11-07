@@ -21,14 +21,14 @@
 * Les formats ergonomiques
  
 
-#### <a href="04-layout.html">4. Layout : disposition des touches et des caractères</a>
+<a href="04-layout.html">4. Layout : disposition des touches et des caractères</a>
 * Disposition physique : ANSI et ISO
 * Disposition logique : ne dites plus "azerty" ou "qwerty"
 * Langue et OS
 * Un cas particulier : l'US International
 
 
-#### <a href="05-comment-choisir.html">5. Comment choisir ?</a>
+<a href="05-comment-choisir.html">5. Comment choisir ?</a>
 * Marketing
 * Type de switch
 * Format
@@ -38,7 +38,7 @@
 * Qualité de fabrication & fiabilité
  
 
-#### <a href="06.1-anatomie-touches.html">6. Anatomie d'un clavier</a>
+<a href="06.1-anatomie-touches.html">6. Anatomie d'un clavier</a>
 * Les touches
   * matériaux
   * légendes
@@ -54,11 +54,11 @@
   * bouncing et chattering
  
 
-#### <a href="07-logiciels">7. Logiciels utiles</a>
+<a href="07-logiciels">7. Logiciels utiles</a>
 * MSKLC
 * KeyTweak
 * SharpKeys
 * AutoHotkey
  
 
-#### <a href="08-liens">8. Liens</a>
+<a href="08-liens">8. Liens</a>
