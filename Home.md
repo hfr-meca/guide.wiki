@@ -61,3 +61,6 @@
  
 
 <a href="08-liens">8. Liens</a>
+* Sites d'information
+* Apprentissage de la dactylo
+* Divers
