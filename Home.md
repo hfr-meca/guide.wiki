@@ -38,20 +38,19 @@
 * Qualité de fabrication & fiabilité
  
 
-<a href="06.1-anatomie-touches.html">6. Anatomie d'un clavier</a>
-* Les touches
-  * matériaux
-  * légendes
-  * profil
-  * monture
-  * remplacer ses touches
+<a href="06.1-anatomie-touches.html">6. Anatomie d'un clavier : les touches</a>
+* matériaux
+* légendes
+* profil
+* monture
+* remplacer ses touches
   
-* <a href="06.2-anatomie-elec.html">Design électrique</a>
-  * ghosting et frappes fantômes
-  * anti-ghosting : blocking et autres solutions
-  * x-Key rollover et appuis simultanés
-  * USB et PS/2
-  * bouncing et chattering
+<a href="06.2-anatomie-elec.html">Anatomie : design électrique</a>
+* ghosting et frappes fantômes
+* anti-ghosting : blocking et autres solutions
+* x-Key rollover et appuis simultanés
+* USB et PS/2
+* bouncing et chattering
  
 
 <a href="07-logiciels">7. Logiciels utiles</a>
